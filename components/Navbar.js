@@ -5,9 +5,12 @@ import Image from "next/image";
 import { Menu, X, Search, ShoppingCart, User } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import { useTranslations } from "next-intl";
+import LanguageSwitcher from "@/components/LanguageSwitcher.js";
 import "./navbar.css";
 
 export default function Navbar() {
+  const t = useTranslations("nav");
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [searchTerm, setSearchTerm] = useState("");
@@ -50,14 +53,14 @@ export default function Navbar() {
           </Link>
 
           <Link href="/explore-courses" className="explore-link">
-            Explore Courses
+            {t("explore_courses")}
           </Link>
 
           <form className="search-box" onSubmit={handleSearch}>
             <Search size={16} />
             <input
               type="text"
-              placeholder="Search courses..."
+              placeholder={t("search_placeholder")}
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
             />
@@ -68,15 +71,16 @@ export default function Navbar() {
         <div className="nav-right">
           <nav className={`nav-links ${open ? "active" : ""}`}>
             <Link href="/explore-courses" className="mobile-only-link" onClick={() => setOpen(false)}>
-              Explore Courses
+              {t("explore_courses")}
             </Link>
-            <Link href="/career-guidance" onClick={() => setOpen(false)}>Career Guidance</Link>
-            <Link href="/ai-coaching" onClick={() => setOpen(false)}>AI Coaching</Link>
-            <Link href="/for-businesses" onClick={() => setOpen(false)}>For Businesses</Link>
-            <Link href="/careers" onClick={() => setOpen(false)}>Careers</Link>
+            <Link href="/career-guidance" onClick={() => setOpen(false)}>{t("career_guidance")}</Link>
+            <Link href="/ai-coaching" onClick={() => setOpen(false)}>{t("ai_coaching")}</Link>
+            <Link href="/for-businesses" onClick={() => setOpen(false)}>{t("for_businesses")}</Link>
+            <Link href="/careers" onClick={() => setOpen(false)}>{t("careers")}</Link>
           </nav>
 
           <div className="nav-actions">
+            <LanguageSwitcher />
             <Link href="/cart" className="icon-btn" aria-label="Cart">
               <ShoppingCart size={18} />
             </Link>

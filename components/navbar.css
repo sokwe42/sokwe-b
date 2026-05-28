@@ -232,3 +232,61 @@
 }
 
 .mobile-only-link { display: none; }
+
+/* LANGUAGE SWITCHER */
+.lang-switcher {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.lang-switcher:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.lang-globe {
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+.lang-select {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.lang-select option {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.navbar.scrolled .lang-switcher {
+  background: #f4f7fc;
+  border-color: #d7e0ee;
+}
+
+.navbar.scrolled .lang-select {
+  color: #0f172a;
+}
+
+.navbar.scrolled .lang-select option {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+@media (max-width: 1080px) {
+  .lang-switcher {
+    padding: 5px 10px;
+  }
+}
