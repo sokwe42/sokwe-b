@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 
@@ -8,6 +8,54 @@ import Navbar from "@/components/Navbar.js";
 import Footer from "@/components/Footer.js";
 
 import "@/app/home.css";
+
+function StatNumber({ target, suffix = "" }) {
+  const ref = useRef(null);
+  const [count, setCount] = useState(0);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    const observer = new IntersectionObserver(
+      ([entry], obs) => {
+        if (!entry.isIntersecting) return;
+
+        if (reduceMotion) {
+          setCount(target);
+        } else {
+          const duration = 1200;
+          const startTime = performance.now();
+
+          const step = (now) => {
+            const progress = Math.min((now - startTime) / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            setCount(Math.round(target * eased));
+            if (progress < 1) requestAnimationFrame(step);
+          };
+          requestAnimationFrame(step);
+        }
+
+        obs.unobserve(el);
+      },
+      { threshold: 0.4 }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [target]);
+
+  return (
+    <h2 ref={ref}>
+      {count.toLocaleString()}
+      {suffix}
+    </h2>
+  );
+}
 
 const logos = [
   { src: "/logos/Raeng.png", alt: "RAENG" },
@@ -57,6 +105,28 @@ export default function Home() {
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [heroIndex, setHeroIndex] = useState(0);
+
+  const revealRefs = useRef(new Set());
+
+  useEffect(() => {
+    const els = Array.from(revealRefs.current);
+    if (!els.length) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+
+    els.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -119,29 +189,31 @@ export default function Home() {
           </div>
 
           <div className="hero-session-card">
-            <div className="hsc-header">
-              <span className="hsc-label">{heroCards[heroIndex].label}</span>
-              <span className={`hsc-badge ${heroCards[heroIndex].badgeClass}`}>
-                {heroCards[heroIndex].badge}
-              </span>
-            </div>
-
-            <div className="hsc-body">
-              <div className="hsc-icon" style={{ background: heroCards[heroIndex].iconBg }}>
-                {heroCards[heroIndex].icon}
+            <div className="hsc-content" key={heroIndex}>
+              <div className="hsc-header">
+                <span className="hsc-label">{heroCards[heroIndex].label}</span>
+                <span className={`hsc-badge ${heroCards[heroIndex].badgeClass}`}>
+                  {heroCards[heroIndex].badge}
+                </span>
               </div>
-              <div className="hsc-info">
-                <h4>{heroCards[heroIndex].title}</h4>
-                <p>{heroCards[heroIndex].duration} · {heroCards[heroIndex].meta}</p>
-              </div>
-            </div>
 
-            <div className="hsc-time">
-              <span>{heroCards[heroIndex].time}</span>
+              <div className="hsc-body">
+                <div className="hsc-icon" style={{ background: heroCards[heroIndex].iconBg }}>
+                  {heroCards[heroIndex].icon}
+                </div>
+                <div className="hsc-info">
+                  <h4>{heroCards[heroIndex].title}</h4>
+                  <p>{heroCards[heroIndex].duration} · {heroCards[heroIndex].meta}</p>
+                </div>
+              </div>
+
+              <div className="hsc-time">
+                <span>{heroCards[heroIndex].time}</span>
+              </div>
             </div>
 
             <div className="hsc-progress">
-              <div className="hsc-progress-bar" />
+              <div className="hsc-progress-bar" key={heroIndex} />
             </div>
 
             <Link href="/explore-courses" className="hsc-explore-btn">
@@ -163,8 +235,15 @@ export default function Home() {
           </div>
 
           <div className="course-carousel">
-            {courseCategories.map((category) => (
-              <div className="course-category-card" key={category.title}>
+            {courseCategories.map((category, index) => (
+              <div
+                className="course-category-card reveal-up"
+                key={category.title}
+                ref={(el) => {
+                  if (el) revealRefs.current.add(el);
+                }}
+                style={{ transitionDelay: `${(index % 6) * 70}ms` }}
+              >
                 <span>{category.icon}</span>
                 {category.badge && (
                   <span className="category-badge">{category.badge}</span>
@@ -180,9 +259,9 @@ export default function Home() {
         </section>
 
         <section className="stats-section">
-          <div><h2>2,000+</h2><p>{t("stat_learners")}</p></div>
-          <div><h2>500+</h2><p>{t("stat_courses")}</p></div>
-          <div><h2>20+</h2><p>{t("stat_paths")}</p></div>
+          <div><StatNumber target={2000} suffix="+" /><p>{t("stat_learners")}</p></div>
+          <div><StatNumber target={500} suffix="+" /><p>{t("stat_courses")}</p></div>
+          <div><StatNumber target={20} suffix="+" /><p>{t("stat_paths")}</p></div>
           <div><h2>AI</h2><p>{t("stat_coaching")}</p></div>
         </section>
 
@@ -214,21 +293,39 @@ export default function Home() {
           </div>
 
           <div className="why-grid">
-            <div className="why-card">
+            <div
+              className="why-card reveal-up"
+              ref={(el) => {
+                if (el) revealRefs.current.add(el);
+              }}
+              style={{ transitionDelay: "0ms" }}
+            >
               <div className="why-icon-box" style={{ background: "rgba(37,99,235,0.18)" }}>🛤️</div>
               <h3>{t("why_card1_title")}</h3>
               <p>{t("why_card1_desc")}</p>
               <span className="why-pill why-pill-outline">{t("why_card1_pill")}</span>
             </div>
 
-            <div className="why-card">
+            <div
+              className="why-card reveal-up"
+              ref={(el) => {
+                if (el) revealRefs.current.add(el);
+              }}
+              style={{ transitionDelay: "80ms" }}
+            >
               <div className="why-icon-box" style={{ background: "rgba(5,150,105,0.18)" }}>🔧</div>
               <h3>{t("why_card2_title")}</h3>
               <p>{t("why_card2_desc")}</p>
               <span className="why-pill why-pill-teal">{t("why_card2_pill")}</span>
             </div>
 
-            <div className="why-card">
+            <div
+              className="why-card reveal-up"
+              ref={(el) => {
+                if (el) revealRefs.current.add(el);
+              }}
+              style={{ transitionDelay: "160ms" }}
+            >
               <div className="why-icon-box" style={{ background: "rgba(251,146,60,0.18)" }}>🧠</div>
               <h3>{t("why_card3_title")}</h3>
               <p>{t("why_card3_desc")}</p>
