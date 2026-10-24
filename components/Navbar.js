@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Menu, X, Search, ShoppingCart, User } from "lucide-react";
+import { Menu, X, Search, User } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
@@ -52,8 +52,8 @@ export default function Navbar() {
             </div>
           </Link>
 
-          <Link href="/explore-courses" className="explore-link">
-            {t("explore_courses")}
+          <Link href="/#course-map" className="explore-link">
+            {t("the_bridge")}
           </Link>
 
           <form className="search-box" onSubmit={handleSearch}>
@@ -70,8 +70,8 @@ export default function Navbar() {
         {/* RIGHT */}
         <div className="nav-right">
           <nav className={`nav-links ${open ? "active" : ""}`}>
-            <Link href="/explore-courses" className="mobile-only-link" onClick={() => setOpen(false)}>
-              {t("explore_courses")}
+            <Link href="/#course-map" className="mobile-only-link" onClick={() => setOpen(false)}>
+              {t("the_bridge")}
             </Link>
             <Link href="/career-guidance" onClick={() => setOpen(false)}>{t("career_guidance")}</Link>
             <Link href="/ai-coaching" onClick={() => setOpen(false)}>{t("ai_coaching")}</Link>
@@ -81,9 +81,6 @@ export default function Navbar() {
 
           <div className="nav-actions">
             <LanguageSwitcher />
-            <Link href="/cart" className="icon-btn" aria-label="Cart">
-              <ShoppingCart size={18} />
-            </Link>
             <Link href="/account" className="icon-btn" aria-label="Account">
               <User size={18} />
             </Link>

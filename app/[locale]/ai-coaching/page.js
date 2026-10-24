@@ -3,6 +3,16 @@ import Navbar from "@/components/Navbar.js";
 import Footer from "@/components/Footer.js";
 import "@/app/ai-coaching/ai.css";
 
+export async function generateMetadata({ params }) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "ai" });
+
+  return {
+    title: t("hero_title"),
+    description: t("hero_desc"),
+  };
+}
+
 export default async function AICoaching() {
   const t = await getTranslations("ai");
 

@@ -1,72 +1,140 @@
 {
   "nav": {
-    "explore_courses": "Explore Courses",
     "career_guidance": "Career Guidance",
     "ai_coaching": "AI Coaching",
-    "for_businesses": "For Businesses",
+    "for_businesses": "For Organisations",
     "careers": "Careers",
+    "the_bridge": "The Bridge",
     "search_placeholder": "Search courses..."
   },
   "home": {
-    "hero_badge": "Online Courses for the 21st Century",
-    "hero_title_invest": "Invest in",
-    "hero_skills": "Skills",
-    "hero_that": "That",
-    "hero_pay_back": "Pay Back",
-    "hero_desc": "Sokwe-b Education offers training courses and certifications that help young Africans launch their professional journey in both formal and informal career paths.",
-    "browse_courses": "Browse Courses",
-    "join_waitlist": "or Join our Waiting list",
-    "rating_count": "star rating from 1200+ students",
-    "hero_card_featured": "Featured Courses",
-    "hero_card_coming_soon": "Coming Soon",
-    "hero_card_self_paced": "Self paced",
-    "hero_explore": "Explore Courses →",
-    "hero_card_property": "Property and Tenancy Management",
-    "hero_card_sports": "Sports Coaching and Sports Management",
-    "hero_card_appliance": "Domestic Appliance Repairing Course",
-    "section_start_learning": "START LEARNING TODAY",
-    "section_explore_title": "Explore skills that can shape your future",
-    "section_explore_desc": "Browse practical course categories built around real career goals. Start with what interests you, then grow step by step.",
-    "view_all_courses": "View All Courses",
-    "explore_courses_btn": "Explore Courses",
-    "stat_learners": "Learners guided",
-    "stat_courses": "Courses available",
-    "stat_paths": "Career paths",
-    "stat_coaching": "Coaching support",
-    "trusted_title": "Trusted by learners, teams, and growing businesses",
-    "trusted_desc": "Sokwe-b connects learners with practical, career-ready skills. We can help you pursue a professional qualification, launch a cleaning business or even learn to repair domestic appliances. Through partnerships with innovation hubs, academic institutions, and trade communities, Sokwe-b opens doors for learners at every level, across formal programs and everyday trades alike",
-    "supported_by": "Supported by",
-    "why_title": "Why Sokwe-b?",
-    "why_subtitle": "Built for every kind of learner — not just the formally qualified",
-    "why_desc": "Whether you're working toward a professional certificate or building a trade from scratch, we combine course discovery, career guidance, and AI coaching to help you move forward with confidence.",
-    "why_card1_title": "Formal and informal pathways",
-    "why_card1_desc": "Courses span accredited professional programmes and practical trades — from accounting and healthcare to cleaning businesses and domestic appliance repair.",
-    "why_card1_pill": "All learners",
-    "why_card2_title": "Real-world, job-ready skills",
-    "why_card2_desc": "Learn skills you can use immediately — for employment, freelancing, starting a trade, or running your own small business. No jargon, no fluff.",
-    "why_card2_pill": "Trades & informal",
-    "why_card3_title": "Our career guidance",
-    "why_card3_desc": "Not sure where to start? Our AI coach helps you identify the right path — whether that's a carpet cleaning course or a project management diploma.",
-    "why_card3_pill": "All learners",
-    "badge_trades": "Trades",
-    "cat_cleaning": "Cleaning & Home Services",
-    "cat_cleaning_desc": "Domestic cleaning, laundry services, and household management.",
-    "cat_repairs": "Repairs & Trades",
-    "cat_repairs_desc": "Appliance repairs, plumbing basics, electrical awareness, and handyman skills.",
-    "cat_garden": "Garden & Agriculture",
-    "cat_garden_desc": "Landscaping, urban farming, crop growing, and garden maintenance.",
-    "cat_it": "IT & Software",
-    "cat_it_desc": "Web development, coding, systems, and digital tools.",
-    "cat_business": "Business Skills",
-    "cat_business_desc": "Entrepreneurship, marketing, sales, and leadership.",
-    "cat_data": "Data & Analytics",
-    "cat_data_desc": "Excel, SQL, data science, and business intelligence.",
-    "cat_ai": "AI & Digital Tools",
-    "cat_ai_desc": "AI productivity, prompt skills, and automation.",
-    "cat_creative": "Creative Skills",
-    "cat_creative_desc": "Design, content creation, branding, and media.",
-    "cat_career": "Career Readiness",
-    "cat_career_desc": "CV building, interviews, workplace skills, and growth."
+    "meta_title": "The Bridge — a digital skills course for young Africans",
+    "meta_desc": "Short whiteboard video lessons on self-awareness, digital fluency, AI, personal branding and climate. Self-paced and beginner friendly.",
+    "eyebrow": "Sokwe-b presents",
+    "app_soon": "iPhone & Android app · Coming soon",
+    "lede": "A course for young Africans who want to cross into the digital world with confidence. Short whiteboard lessons on knowing yourself, working with technology and AI, building your personal brand and caring for the planet.",
+    "cta_map": "See the course map",
+    "cta_waitlist": "Join the app waitlist",
+    "facts_label": "Course at a glance",
+    "board_label": "Whiteboard sketch of the course host standing beside a bridge",
+    "board_note": "today: what is digital fluency?",
+    "map_kicker": "Course map",
+    "map_title": "Five ideas, one crossing",
+    "map_desc": "The Bridge takes you from understanding yourself to using technology with purpose. Each area below is a span of the bridge.",
+    "status_label": "Production status",
+    "status_ready": "Ready",
+    "status_written": "<strong>All 7 modules written</strong> with lessons, activities and assessments.",
+    "status_live": "In production",
+    "status_videos": "<strong>Video lessons</strong> are being recorded, starting with Module 1, Lesson 1.",
+    "status_soon": "Coming soon",
+    "status_app": "<strong>The Bridge app for iPhone and Android</strong>, with every lesson and your progress in one place.",
+    "status_app_link": "Join the waitlist",
+    "status_later": "Coming later",
+    "status_book": "<strong>The Bridge book</strong>, adapted from the course for reading offline.",
+    "app_badge": "Coming soon",
+    "app_title": "The Bridge, in your pocket",
+    "app_desc": "The full course is coming to iPhone and Android. Watch lessons, do the activities and keep your place as you cross from one module to the next.",
+    "app_cta": "Join the waitlist",
+    "app_note": "Waitlist members hear first when the app launches.",
+    "phone_label": "Preview of The Bridge app",
+    "phone_hi": "Welcome back",
+    "phone_progress": "Module 1 · Lesson 2 of 6",
+    "phone_continue": "Continue lesson",
+    "phone_continue_meta": "Self-awareness · 10 min",
+    "phone_lesson1": "Lesson 1",
+    "phone_completed": "Completed",
+    "phone_lesson3": "Lesson 3",
+    "phone_next": "Up next",
+    "phone_quiz": "Module quiz",
+    "phone_quiz_meta": "Unlocks after Lesson 6",
+    "phone_tag": "Coming soon",
+    "host_kicker": "Meet your host",
+    "host_title": "Lessons from someone who teaches for a living",
+    "host_bio": "The Bridge is written and produced by <strong>Pascal Aloo</strong>, an AI coach and trainer and an engineering lecturer. Through Sokwe-b he trains organisations on digital literacy, AI and IoT. The Bridge brings that same practical teaching to young people, in plain language and with examples from home.",
+    "host_hand": "Start with Lesson 1. Cross one span at a time.",
+    "more_kicker": "Beyond the lessons",
+    "more_title": "Want more help along the way?",
+    "notify_title": "Join the waitlist",
+    "notify_desc": "Be among the first to cross when The Bridge app launches. We'll also email you as each new lesson goes live. No spam.",
+    "form_name": "Your name",
+    "form_email": "Your email",
+    "form_submit": "Join the waitlist",
+    "form_loading": "Joining...",
+    "form_success": "You're on the waitlist! We'll email you as soon as The Bridge app launches on iPhone and Android.",
+    "form_error": "Something went wrong. Please try again.",
+    "form_network": "Network error — please check your connection and try again.",
+    "facts": [
+      {
+        "value": "7",
+        "label": "modules"
+      },
+      {
+        "value": "~10 min",
+        "label": "per video lesson"
+      },
+      {
+        "value": "Self-paced",
+        "label": "beginner friendly"
+      }
+    ],
+    "why": [
+      {
+        "title": "Ten minutes at a time",
+        "desc": "Each lesson is one short whiteboard video with the same friendly host, so you can learn on a matatu ride or between classes."
+      },
+      {
+        "title": "Start from zero",
+        "desc": "No jargon and no prior knowledge needed. Every idea is explained with examples from Kenya and East Africa."
+      },
+      {
+        "title": "Learn by doing",
+        "desc": "Modules end with an activity and a short quiz, so you leave each one with something you can use straight away."
+      }
+    ],
+    "spans": [
+      {
+        "title": "Self-awareness",
+        "desc": "Your strengths, values and goals, and how they point to a direction."
+      },
+      {
+        "title": "Digital fluency",
+        "desc": "Confident, safe everyday use of the tools that school and work now expect."
+      },
+      {
+        "title": "Artificial intelligence",
+        "desc": "What AI is, what it is good at, and how to use it well for study and work."
+      },
+      {
+        "title": "Personal branding",
+        "desc": "Showing the world what you can do, online and in person."
+      },
+      {
+        "title": "Climate & sustainability",
+        "desc": "The challenges and opportunities shaping your generation's future."
+      }
+    ],
+    "app_points": [
+      "Every video lesson in one app, on iPhone or Android",
+      "Module activities and quizzes",
+      "Your progress, saved as you go"
+    ],
+    "more": [
+      {
+        "title": "AI Coaching",
+        "desc": "One-to-one sessions on AI tools, prompting and productivity.",
+        "cta": "Book a session →"
+      },
+      {
+        "title": "Career Guidance",
+        "desc": "Work out which direction fits your strengths and goals.",
+        "cta": "Get guidance →"
+      },
+      {
+        "title": "For Organisations",
+        "desc": "Digital literacy, AI and IoT training for your team.",
+        "cta": "Request training →"
+      }
+    ]
   },
   "ai": {
     "badge": "AI Coaching",

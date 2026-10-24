@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import HoneypotField from "@/components/HoneypotField.js";
 
 export default function BusinessForm() {
-  const [form, setForm] = useState({ company: "", email: "", training_area: "", message: "" });
+  const [form, setForm] = useState({ company: "", email: "", training_area: "", message: "", website: "" });
   const [status, setStatus] = useState("idle");
   const [errorMsg, setErrorMsg] = useState("");
 
@@ -47,6 +48,7 @@ export default function BusinessForm() {
 
   return (
     <form className="business-form" onSubmit={handleSubmit}>
+      <HoneypotField value={form.website} onChange={handleChange} />
       <div className="form-row">
         <input type="text" name="company" placeholder="Company name" value={form.company} onChange={handleChange} required />
         <input type="email" name="email" placeholder="Work email" value={form.email} onChange={handleChange} required />

@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import HoneypotField from "@/components/HoneypotField.js";
 
 export default function ContactForm() {
-  const [form, setForm] = useState({ name: "", email: "" });
+  const [form, setForm] = useState({ name: "", email: "", website: "" });
   const [status, setStatus] = useState("idle");
   const [errorMsg, setErrorMsg] = useState("");
 
@@ -48,8 +49,9 @@ export default function ContactForm() {
   return (
     <form className="contact-form" onSubmit={handleSubmit}>
       <h4>Join our Mailing List</h4>
-      <p className="contact-subtext">Be the first to know when new courses go live.</p>
+      <p className="contact-subtext">Be the first to know when new Bridge lessons go live.</p>
 
+      <HoneypotField value={form.website} onChange={handleChange} />
       <input
         type="text"
         name="name"

@@ -1,336 +1,264 @@
-"use client";
-
-import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { useTranslations } from "next-intl";
+import { Bricolage_Grotesque, Figtree, Caveat } from "next/font/google";
+import { getTranslations } from "next-intl/server";
 
 import Navbar from "@/components/Navbar.js";
 import Footer from "@/components/Footer.js";
+import WaitlistForm from "@/components/WaitlistForm.js";
 
-import "@/app/home.css";
+import "@/app/bridge.css";
 
-function StatNumber({ target, suffix = "" }) {
-  const ref = useRef(null);
-  const [count, setCount] = useState(0);
+const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-bh-display" });
+const body = Figtree({ subsets: ["latin"], variable: "--font-bh-body" });
+const hand = Caveat({ subsets: ["latin"], weight: "600", variable: "--font-bh-hand" });
 
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-
-    const reduceMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    const observer = new IntersectionObserver(
-      ([entry], obs) => {
-        if (!entry.isIntersecting) return;
-
-        if (reduceMotion) {
-          setCount(target);
-        } else {
-          const duration = 1200;
-          const startTime = performance.now();
-
-          const step = (now) => {
-            const progress = Math.min((now - startTime) / duration, 1);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            setCount(Math.round(target * eased));
-            if (progress < 1) requestAnimationFrame(step);
-          };
-          requestAnimationFrame(step);
-        }
-
-        obs.unobserve(el);
-      },
-      { threshold: 0.4 }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [target]);
-
-  return (
-    <h2 ref={ref}>
-      {count.toLocaleString()}
-      {suffix}
-    </h2>
-  );
-}
-
-const logos = [
-  { src: "/logos/Raeng.png", alt: "RAENG" },
-  { src: "/logos/Jasiri.png", alt: "Jasiri" },
-  { src: "/logos/54Collective.png", alt: "54 Collective" },
-  { src: "/logos/UON.png", alt: "University of Nairobi" },
-  { src: "/logos/Multichoice.png", alt: "Multichoice" },
-  { src: "/logos/Benz.png", alt: "Mercedes Benz Fellowship" },
-  { src: "/logos/edens.png", alt: "Edens" },
+const whyIcons = [
+  <svg key="video" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="24" rx="3" /><path d="M20 17 l9 5 l-9 5 z M16 40 h16" /></svg>,
+  <svg key="bridge" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 38 Q 24 8 40 38" /><path d="M8 38 h32 M16 38 v-9 M24 38 v-13 M32 38 v-9" /></svg>,
+  <svg key="sheet" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8 h20 l6 6 v26 h-26 z" /><path d="M18 20 h14 M18 26 h14 M18 32 h8" /></svg>,
 ];
 
-export default function Home() {
-  const t = useTranslations("home");
+const moreLinks = ["/ai-coaching", "/career-guidance", "/for-businesses"];
 
-  const heroCards = [
-    {
-      icon: "🏠", iconBg: "#2563eb",
-      label: t("hero_card_featured"), badge: t("hero_card_coming_soon"), badgeClass: "badge-green",
-      title: t("hero_card_property"), duration: "3 hrs", meta: "KSh 2,500",
-      time: t("hero_card_self_paced"),
-    },
-    {
-      icon: "⚽", iconBg: "#7c3aed",
-      label: t("hero_card_featured"), badge: t("hero_card_coming_soon"), badgeClass: "badge-blue",
-      title: t("hero_card_sports"), duration: "3 hrs", meta: "KSh 2,500",
-      time: t("hero_card_self_paced"),
-    },
-    {
-      icon: "🔧", iconBg: "#059669",
-      label: t("hero_card_featured"), badge: t("hero_card_coming_soon"), badgeClass: "badge-amber",
-      title: t("hero_card_appliance"), duration: "2 hrs 45 Min", meta: "KSh 2,500",
-      time: t("hero_card_self_paced"),
-    },
-  ];
+const strong = (chunks) => <strong>{chunks}</strong>;
 
-  const courseCategories = [
-    { icon: "🧹", badge: t("badge_trades"), title: t("cat_cleaning"), text: t("cat_cleaning_desc") },
-    { icon: "🔧", badge: t("badge_trades"), title: t("cat_repairs"), text: t("cat_repairs_desc") },
-    { icon: "🌱", badge: t("badge_trades"), title: t("cat_garden"), text: t("cat_garden_desc") },
-    { icon: "💻", title: t("cat_it"), text: t("cat_it_desc") },
-    { icon: "📈", title: t("cat_business"), text: t("cat_business_desc") },
-    { icon: "📊", title: t("cat_data"), text: t("cat_data_desc") },
-    { icon: "🤖", title: t("cat_ai"), text: t("cat_ai_desc") },
-    { icon: "🎨", title: t("cat_creative"), text: t("cat_creative_desc") },
-    { icon: "💼", title: t("cat_career"), text: t("cat_career_desc") },
-  ];
+export async function generateMetadata({ params }) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "home" });
 
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [heroIndex, setHeroIndex] = useState(0);
+  return {
+    title: t("meta_title"),
+    description: t("meta_desc"),
+  };
+}
 
-  const revealRefs = useRef(new Set());
+export default async function Home() {
+  const t = await getTranslations("home");
 
-  useEffect(() => {
-    const els = Array.from(revealRefs.current);
-    if (!els.length) return;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.15 }
-    );
-
-    els.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
-  }, []);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentIndex((prev) => (prev + 1) % logos.length);
-    }, 2200);
-    return () => clearInterval(interval);
-  }, []);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setHeroIndex((prev) => (prev + 1) % heroCards.length);
-    }, 3000);
-    return () => clearInterval(interval);
-  }, []);
-
-  const visibleLogos = [
-    logos[currentIndex % logos.length],
-    logos[(currentIndex + 1) % logos.length],
-    logos[(currentIndex + 2) % logos.length],
-  ];
+  const facts = t.raw("facts");
+  const why = t.raw("why");
+  const spans = t.raw("spans");
+  const appPoints = t.raw("app_points");
+  const more = t.raw("more");
 
   return (
     <>
       <Navbar />
 
-      <div className="hero-wrapper">
-        <section className="hero-section">
-          <div className="hero-content">
-            <span className="hero-badge">{t("hero_badge")}</span>
-
-            <h1>
-              {t("hero_title_invest")} <span className="hero-highlight">{t("hero_skills")}</span><br />
-              <span className="hero-highlight">{t("hero_that")}</span> {t("hero_pay_back")}
-            </h1>
-
-            <p>{t("hero_desc")}</p>
-
-            <div className="hero-buttons">
-              <Link href="/explore-courses" className="primary-btn">
-                {t("browse_courses")}
-              </Link>
-              <Link href="#contact" className="waitlist-btn">
-                {t("join_waitlist")}
-              </Link>
-            </div>
-
-            <div className="hero-social-proof">
-              <div className="hero-avatars">
-                <span className="avatar avatar-1">AW</span>
-                <span className="avatar avatar-2">BO</span>
-                <span className="avatar avatar-3">CM</span>
-                <span className="avatar avatar-4">DK</span>
+      <main className={`bh ${display.variable} ${body.variable} ${hand.variable}`}>
+        {/* HERO */}
+        <section className="bh-hero">
+          <div className="bh-wrap bh-hero-grid">
+            <div className="bh-hero-copy">
+              <div className="bh-hero-top">
+                <p className="bh-eyebrow"><span className="bh-dot" />{t("eyebrow")}</p>
+                <a className="bh-soon" href="#app">{t("app_soon")}</a>
               </div>
-              <div className="hero-rating">
-                <span className="stars">★★★★★</span>
-                <span className="rating-score">4.9</span>
-                <span className="rating-count">{t("rating_count")}</span>
-              </div>
-            </div>
-          </div>
-
-          <div className="hero-session-card">
-            <div className="hsc-content" key={heroIndex}>
-              <div className="hsc-header">
-                <span className="hsc-label">{heroCards[heroIndex].label}</span>
-                <span className={`hsc-badge ${heroCards[heroIndex].badgeClass}`}>
-                  {heroCards[heroIndex].badge}
+              {/* Course name is a brand, so it stays in English in every locale */}
+              <h1 className="bh-title" dir="ltr">
+                The{" "}
+                <span className="bh-scribble">
+                  Bridge
+                  <svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M4 16 C 70 4, 150 22, 296 8" />
+                  </svg>
                 </span>
+              </h1>
+              <p className="bh-lede">{t("lede")}</p>
+              <div className="bh-actions">
+                <a className="bh-btn bh-btn-primary" href="#course-map">{t("cta_map")}</a>
+                <a className="bh-btn bh-btn-ghost" href="#notify">{t("cta_waitlist")}</a>
               </div>
-
-              <div className="hsc-body">
-                <div className="hsc-icon" style={{ background: heroCards[heroIndex].iconBg }}>
-                  {heroCards[heroIndex].icon}
-                </div>
-                <div className="hsc-info">
-                  <h4>{heroCards[heroIndex].title}</h4>
-                  <p>{heroCards[heroIndex].duration} · {heroCards[heroIndex].meta}</p>
-                </div>
-              </div>
-
-              <div className="hsc-time">
-                <span>{heroCards[heroIndex].time}</span>
-              </div>
+              <ul className="bh-facts" aria-label={t("facts_label")}>
+                {facts.map((fact) => (
+                  <li key={fact.label}><strong>{fact.value}</strong><span>{fact.label}</span></li>
+                ))}
+              </ul>
             </div>
 
-            <div className="hsc-progress">
-              <div className="hsc-progress-bar" key={heroIndex} />
-            </div>
-
-            <Link href="/explore-courses" className="hsc-explore-btn">
-              {t("hero_explore")}
-            </Link>
+            <figure className="bh-board" aria-label={t("board_label")}>
+              <div className="bh-board-frame">
+                <span className="bh-board-tag">L1 · M1</span>
+                <svg className="bh-sketch" viewBox="0 0 420 300" aria-hidden="true">
+                  {/* bridge */}
+                  <path className="d d1" d="M20 220 H400" />
+                  <path className="d d2" d="M40 220 Q 210 70 380 220" />
+                  <path className="d d3" d="M80 220 V 168 M120 220 V 137 M160 220 V 118 M210 220 V 112 M260 220 V 118 M300 220 V 137 M340 220 V 168" />
+                  <path className="d d4" d="M20 240 q 20 -8 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0" />
+                  {/* labels on the far bank */}
+                  <path className="d d5" d="M340 60 h52 v30 h-52 z M348 70 h36 M348 80 h24" />
+                  <circle className="d d5" cx="300" cy="46" r="14" />
+                  <path className="d d5" d="M294 46 l5 5 l9 -11" />
+                  {/* host */}
+                  <circle className="d d6" cx="92" cy="74" r="22" />
+                  <path className="d d6" d="M72 66 q 20 -26 42 -2" />
+                  <circle className="d d7" cx="84" cy="76" r="6" />
+                  <circle className="d d7" cx="100" cy="76" r="6" />
+                  <path className="d d7" d="M90 76 h4 M86 88 q 6 5 12 0" />
+                  <path className="d d6" d="M92 96 v14 M66 150 q 2 -38 26 -40 q 24 2 26 40 M70 150 h44" />
+                  <path className="d d8" d="M114 122 l 44 -30" />
+                  <path className="d d8" d="M158 92 l 6 -4" />
+                </svg>
+                <figcaption className="bh-note">{t("board_note")}</figcaption>
+              </div>
+            </figure>
           </div>
         </section>
-      </div>
 
-      <main className="home-page">
-        <section className="career-paths-section">
-          <div className="career-paths-text">
-            <span>{t("section_start_learning")}</span>
-            <h2>{t("section_explore_title")}</h2>
-            <p>{t("section_explore_desc")}</p>
-            <Link href="/explore-courses" className="category-btn">
-              {t("view_all_courses")}
-            </Link>
-          </div>
-
-          <div className="course-carousel">
-            {courseCategories.map((category, index) => (
-              <div
-                className="course-category-card reveal-up"
-                key={category.title}
-                ref={(el) => {
-                  if (el) revealRefs.current.add(el);
-                }}
-                style={{ transitionDelay: `${(index % 6) * 70}ms` }}
-              >
-                <span>{category.icon}</span>
-                {category.badge && (
-                  <span className="category-badge">{category.badge}</span>
-                )}
-                <h3>{category.title}</h3>
-                <p>{category.text}</p>
-                <Link href="/explore-courses" className="category-btn">
-                  {t("explore_courses_btn")}
-                </Link>
-              </div>
+        {/* WHAT IT IS */}
+        <section className="bh-why">
+          <div className="bh-wrap bh-why-grid">
+            {why.map((item, i) => (
+              <article className="bh-why-item" key={item.title}>
+                {whyIcons[i]}
+                <h3>{item.title}</h3>
+                <p>{item.desc}</p>
+              </article>
             ))}
           </div>
         </section>
 
-        <section className="stats-section">
-          <div><StatNumber target={2000} suffix="+" /><p>{t("stat_learners")}</p></div>
-          <div><StatNumber target={500} suffix="+" /><p>{t("stat_courses")}</p></div>
-          <div><StatNumber target={20} suffix="+" /><p>{t("stat_paths")}</p></div>
-          <div><h2>AI</h2><p>{t("stat_coaching")}</p></div>
-        </section>
+        {/* COURSE MAP */}
+        <section className="bh-map" id="course-map">
+          <div className="bh-wrap">
+            <div className="bh-head">
+              <p className="bh-kicker">{t("map_kicker")}</p>
+              <h2>{t("map_title")}</h2>
+              <p>{t("map_desc")}</p>
+            </div>
 
-        <section className="trusted-section">
-          <div className="trusted-top">
-            <h2 className="trusted-title">{t("trusted_title")}</h2>
-            <p className="trusted-text">{t("trusted_desc")}</p>
-          </div>
+            <ol className="bh-spans">
+              {spans.map((span, i) => (
+                <li className="bh-span" key={span.title}>
+                  <span className="bh-span-n">{String(i + 1).padStart(2, "0")}</span>
+                  <h3>{span.title}</h3>
+                  <p>{span.desc}</p>
+                </li>
+              ))}
+            </ol>
 
-          <div className="trusted-bottom">
-            <div className="trusted-line">
-              <span className="support-tag">{t("supported_by")}</span>
-              <div className="logo-carousel">
-                {visibleLogos.map((logo, index) => (
-                  <div className="logo-card" key={`${logo.alt}-${index}`}>
-                    <img src={logo.src} alt={logo.alt} />
-                  </div>
-                ))}
+            <div className="bh-status" aria-label={t("status_label")}>
+              <div className="bh-status-row">
+                <span className="bh-pill bh-pill-done">{t("status_ready")}</span>
+                <p>{t.rich("status_written", { strong })}</p>
+              </div>
+              <div className="bh-status-row">
+                <span className="bh-pill bh-pill-live">{t("status_live")}</span>
+                <p>{t.rich("status_videos", { strong })}</p>
+              </div>
+              <div className="bh-status-row">
+                <span className="bh-pill bh-pill-soon">{t("status_soon")}</span>
+                <p>
+                  {t.rich("status_app", { strong })}{" "}
+                  <a className="bh-inline" href="#notify">{t("status_app_link")}</a>
+                </p>
+              </div>
+              <div className="bh-status-row">
+                <span className="bh-pill bh-pill-later">{t("status_later")}</span>
+                <p>{t.rich("status_book", { strong })}</p>
               </div>
             </div>
           </div>
         </section>
 
-        <section className="why-section">
-          <div className="section-heading">
-            <span>{t("why_title")}</span>
-            <h2>{t("why_subtitle")}</h2>
-            <p>{t("why_desc")}</p>
+        {/* APP */}
+        <section className="bh-app" id="app">
+          <div className="bh-wrap bh-app-grid">
+            <div className="bh-app-copy">
+              <span className="bh-badge">{t("app_badge")}</span>
+              <h2>{t("app_title")}</h2>
+              <p>{t("app_desc")}</p>
+              <ul className="bh-app-list">
+                {appPoints.map((point) => (
+                  <li key={point}><span aria-hidden="true">▸</span>{point}</li>
+                ))}
+              </ul>
+              <a className="bh-btn bh-btn-primary" href="#notify">{t("app_cta")}</a>
+              <p className="bh-app-note">{t("app_note")}</p>
+            </div>
+
+            <div className="bh-phone" role="img" aria-label={t("phone_label")}>
+              <div className="bh-phone-body">
+                <div className="bh-phone-notch" />
+                <div className="bh-screen">
+                  <p className="bh-scr-hi">{t("phone_hi")}</p>
+                  <p className="bh-scr-title">The Bridge</p>
+                  <div className="bh-scr-progress"><span style={{ width: "28%" }} /></div>
+                  <p className="bh-scr-sub">{t("phone_progress")}</p>
+                  <div className="bh-scr-card bh-scr-now">
+                    <div className="bh-scr-play">▶</div>
+                    <div><strong>{t("phone_continue")}</strong><span>{t("phone_continue_meta")}</span></div>
+                  </div>
+                  <div className="bh-scr-card">
+                    <i className="ok">✓</i>
+                    <div><strong>{t("phone_lesson1")}</strong><span>{t("phone_completed")}</span></div>
+                  </div>
+                  <div className="bh-scr-card">
+                    <i>3</i>
+                    <div><strong>{t("phone_lesson3")}</strong><span>{t("phone_next")}</span></div>
+                  </div>
+                  <div className="bh-scr-card bh-scr-dim">
+                    <i>Q</i>
+                    <div><strong>{t("phone_quiz")}</strong><span>{t("phone_quiz_meta")}</span></div>
+                  </div>
+                </div>
+              </div>
+              <span className="bh-phone-tag">{t("phone_tag")}</span>
+            </div>
           </div>
+        </section>
 
-          <div className="why-grid">
-            <div
-              className="why-card reveal-up"
-              ref={(el) => {
-                if (el) revealRefs.current.add(el);
-              }}
-              style={{ transitionDelay: "0ms" }}
-            >
-              <div className="why-icon-box" style={{ background: "rgba(37,99,235,0.18)" }}>🛤️</div>
-              <h3>{t("why_card1_title")}</h3>
-              <p>{t("why_card1_desc")}</p>
-              <span className="why-pill why-pill-outline">{t("why_card1_pill")}</span>
+        {/* HOST */}
+        <section className="bh-host">
+          <div className="bh-wrap bh-host-grid">
+            <div className="bh-host-art" aria-hidden="true">
+              <svg viewBox="0 0 220 220">
+                <circle cx="110" cy="110" r="100" className="ring" />
+                <circle cx="110" cy="82" r="34" className="ln" />
+                <path className="ln" d="M78 70 q 32 -40 64 -2" />
+                <circle cx="97" cy="86" r="9" className="ln" />
+                <circle cx="123" cy="86" r="9" className="ln" />
+                <path className="ln" d="M106 86 h8 M100 104 q 10 8 20 0" />
+                <path className="ln" d="M110 116 v14 M62 196 q 4 -64 48 -66 q 44 2 48 66" />
+              </svg>
             </div>
+            <div className="bh-host-copy">
+              <p className="bh-kicker">{t("host_kicker")}</p>
+              <h2>{t("host_title")}</h2>
+              <p>{t.rich("host_bio", { strong })}</p>
+              <p className="bh-hand">{t("host_hand")}</p>
+            </div>
+          </div>
+        </section>
 
-            <div
-              className="why-card reveal-up"
-              ref={(el) => {
-                if (el) revealRefs.current.add(el);
-              }}
-              style={{ transitionDelay: "80ms" }}
-            >
-              <div className="why-icon-box" style={{ background: "rgba(5,150,105,0.18)" }}>🔧</div>
-              <h3>{t("why_card2_title")}</h3>
-              <p>{t("why_card2_desc")}</p>
-              <span className="why-pill why-pill-teal">{t("why_card2_pill")}</span>
+        {/* SERVICES */}
+        <section className="bh-more">
+          <div className="bh-wrap">
+            <div className="bh-head bh-head-left">
+              <p className="bh-kicker">{t("more_kicker")}</p>
+              <h2>{t("more_title")}</h2>
             </div>
+            <div className="bh-more-grid">
+              {more.map((card, i) => (
+                <Link className="bh-card" href={moreLinks[i]} key={moreLinks[i]}>
+                  <h3>{card.title}</h3>
+                  <p>{card.desc}</p>
+                  <span className="bh-arrow">{card.cta}</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
 
-            <div
-              className="why-card reveal-up"
-              ref={(el) => {
-                if (el) revealRefs.current.add(el);
-              }}
-              style={{ transitionDelay: "160ms" }}
-            >
-              <div className="why-icon-box" style={{ background: "rgba(251,146,60,0.18)" }}>🧠</div>
-              <h3>{t("why_card3_title")}</h3>
-              <p>{t("why_card3_desc")}</p>
-              <span className="why-pill why-pill-outline">{t("why_card3_pill")}</span>
+        {/* NOTIFY */}
+        <section className="bh-notify" id="notify">
+          <div className="bh-wrap bh-notify-grid">
+            <div>
+              <span className="bh-badge bh-badge-dark">{t("app_soon")}</span>
+              <h2>{t("notify_title")}</h2>
+              <p>{t("notify_desc")}</p>
             </div>
+            <WaitlistForm />
           </div>
         </section>
       </main>

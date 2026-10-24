@@ -1,72 +1,140 @@
 {
   "nav": {
-    "explore_courses": "Chunguza Kozi",
     "career_guidance": "Mwongozo wa Kazi",
     "ai_coaching": "Mafunzo ya AI",
-    "for_businesses": "Kwa Biashara",
+    "for_businesses": "Kwa Mashirika",
     "careers": "Kazi",
+    "the_bridge": "The Bridge",
     "search_placeholder": "Tafuta kozi..."
   },
   "home": {
-    "hero_badge": "Kozi za Mtandaoni kwa Karne ya 21",
-    "hero_title_invest": "Wekeza katika",
-    "hero_skills": "Ujuzi",
-    "hero_that": "Ambao",
-    "hero_pay_back": "Utalipa Tena",
-    "hero_desc": "Sokwe-b Education inatoa kozi za mafunzo na vyeti vinavyosaidia vijana wa Afrika kuanzisha safari yao ya kitaaluma katika njia rasmi na zisizo rasmi za kazi.",
-    "browse_courses": "Tazama Kozi",
-    "join_waitlist": "au Jiunge na Orodha ya Kusubiri",
-    "rating_count": "ukadiriaji wa nyota kutoka kwa wanafunzi 1200+",
-    "hero_card_featured": "Kozi Maarufu",
-    "hero_card_coming_soon": "Inakuja Hivi Karibuni",
-    "hero_card_self_paced": "Kwa kasi yako",
-    "hero_explore": "Chunguza Kozi →",
-    "hero_card_property": "Usimamizi wa Mali na Upangaji",
-    "hero_card_sports": "Ufundishaji wa Michezo na Usimamizi wa Michezo",
-    "hero_card_appliance": "Kozi ya Kutengeneza Vifaa vya Nyumbani",
-    "section_start_learning": "ANZA KUJIFUNZA LEO",
-    "section_explore_title": "Gundua ujuzi unaoweza kubadilisha mustakabali wako",
-    "section_explore_desc": "Vinjari makundi ya kozi za vitendo zilizojengwa kuzunguka malengo ya kweli ya kazi. Anza na kinachokuvutia, kisha endelea hatua kwa hatua.",
-    "view_all_courses": "Angalia Kozi Zote",
-    "explore_courses_btn": "Chunguza Kozi",
-    "stat_learners": "Wanafunzi walioongozwa",
-    "stat_courses": "Kozi zinazopatikana",
-    "stat_paths": "Njia za kazi",
-    "stat_coaching": "Msaada wa mafunzo",
-    "trusted_title": "Inayoaminiwa na wanafunzi, timu, na biashara zinazokua",
-    "trusted_desc": "Sokwe-b inaunganisha wanafunzi na ujuzi wa vitendo unaofaa kwa kazi. Tunaweza kukusaidia kutafuta sifa za kitaaluma, kuanzisha biashara ya usafi au hata kujifunza kutengeneza vifaa vya nyumbani. Kupitia ushirikiano na vituo vya ubunifu, taasisi za kitaaluma, na jumuiya za biashara, Sokwe-b inafungua milango kwa wanafunzi wa kila kiwango.",
-    "supported_by": "Inaungwa mkono na",
-    "why_title": "Kwa nini Sokwe-b?",
-    "why_subtitle": "Imejengwa kwa kila aina ya mwanafunzi — si tu wenye sifa rasmi",
-    "why_desc": "Iwe unafanya kazi kuelekea cheti cha kitaaluma au kujenga biashara kutoka mwanzo, tunachanganya ugunduzi wa kozi, mwongozo wa kazi, na mafunzo ya AI kukusaidia kusonga mbele kwa ujasiri.",
-    "why_card1_title": "Njia rasmi na zisizo rasmi",
-    "why_card1_desc": "Kozi zinajumuisha programu za kitaaluma zilizoidhinishwa na biashara za vitendo — kutoka uhasibu na afya hadi biashara za usafi na utengenezaji wa vifaa vya nyumbani.",
-    "why_card1_pill": "Wanafunzi wote",
-    "why_card2_title": "Ujuzi wa ulimwengu halisi, unaofaa kwa kazi",
-    "why_card2_desc": "Jifunze ujuzi unaotumiwa mara moja — kwa ajili ya ajira, kazi ya kujitegemea, kuanzisha biashara, au kuendesha biashara yako ndogo. Hakuna lugha ngumu, hakuna upotoshaji.",
-    "why_card2_pill": "Biashara na zisizo rasmi",
-    "why_card3_title": "Mwongozo wetu wa kazi",
-    "why_card3_desc": "Hujui pa kuanza? Kocha wetu wa AI anakusaidia kutambua njia sahihi — iwe ni kozi ya usafi wa zulia au diploma ya usimamizi wa mradi.",
-    "why_card3_pill": "Wanafunzi wote",
-    "badge_trades": "Biashara",
-    "cat_cleaning": "Usafi na Huduma za Nyumbani",
-    "cat_cleaning_desc": "Usafi wa nyumbani, huduma za dobi, na usimamizi wa kaya.",
-    "cat_repairs": "Utengenezaji na Biashara",
-    "cat_repairs_desc": "Utengenezaji wa vifaa, msingi wa mabomba, uelewa wa umeme, na ujuzi wa fundi.",
-    "cat_garden": "Bustani na Kilimo",
-    "cat_garden_desc": "Mandhari, kilimo cha mijini, ukuzaji wa mazao, na matengenezo ya bustani.",
-    "cat_it": "IT na Programu",
-    "cat_it_desc": "Ukuzaji wa wavuti, msimbo, mifumo, na zana za kidijitali.",
-    "cat_business": "Ujuzi wa Biashara",
-    "cat_business_desc": "Ujasiriamali, masoko, mauzo, na uongozi.",
-    "cat_data": "Data na Uchambuzi",
-    "cat_data_desc": "Excel, SQL, sayansi ya data, na ujuzi wa biashara.",
-    "cat_ai": "AI na Zana za Kidijitali",
-    "cat_ai_desc": "Tija ya AI, ujuzi wa maagizo, na uendeshaji otomatiki.",
-    "cat_creative": "Ujuzi wa Ubunifu",
-    "cat_creative_desc": "Muundo, uundaji wa maudhui, utambulisho wa biashara, na vyombo vya habari.",
-    "cat_career": "Utayarishaji wa Kazi",
-    "cat_career_desc": "Ujenzi wa CV, mahojiano, ujuzi wa mahali pa kazi, na ukuaji."
+    "meta_title": "The Bridge — kozi ya ujuzi wa kidijitali kwa vijana wa Afrika",
+    "meta_desc": "Masomo mafupi ya video ya ubao mweupe kuhusu kujitambua, ujuzi wa kidijitali, AI, chapa binafsi na tabianchi. Kwa kasi yako na rafiki kwa wanaoanza.",
+    "eyebrow": "Sokwe-b inawasilisha",
+    "app_soon": "Programu ya iPhone na Android · Inakuja hivi karibuni",
+    "lede": "Kozi kwa vijana wa Afrika wanaotaka kuvuka kuingia ulimwengu wa kidijitali kwa kujiamini. Masomo mafupi ya ubao mweupe kuhusu kujitambua, kufanya kazi na teknolojia na AI, kujenga chapa yako binafsi na kutunza sayari.",
+    "cta_map": "Tazama ramani ya kozi",
+    "cta_waitlist": "Jiunge na orodha ya kusubiri",
+    "facts_label": "Kozi kwa muhtasari",
+    "board_label": "Mchoro wa ubao mweupe wa mwenyeji wa kozi akiwa amesimama kando ya daraja",
+    "board_note": "leo: ujuzi wa kidijitali ni nini?",
+    "map_kicker": "Ramani ya kozi",
+    "map_title": "Mawazo matano, kivuko kimoja",
+    "map_desc": "The Bridge inakutoa kwenye kujielewa hadi kutumia teknolojia kwa makusudi. Kila eneo hapa chini ni sehemu moja ya daraja.",
+    "status_label": "Hali ya utayarishaji",
+    "status_ready": "Tayari",
+    "status_written": "<strong>Moduli zote 7 zimeandikwa</strong> pamoja na masomo, mazoezi na tathmini.",
+    "status_live": "Inatayarishwa",
+    "status_videos": "<strong>Masomo ya video</strong> yanarekodiwa, kuanzia Moduli 1, Somo 1.",
+    "status_soon": "Inakuja hivi karibuni",
+    "status_app": "<strong>Programu ya The Bridge kwa iPhone na Android</strong>, ikiwa na kila somo na maendeleo yako mahali pamoja.",
+    "status_app_link": "Jiunge na orodha ya kusubiri",
+    "status_later": "Itakuja baadaye",
+    "status_book": "<strong>Kitabu cha The Bridge</strong>, kilichotoholewa kutoka kwa kozi kwa ajili ya kusoma nje ya mtandao.",
+    "app_badge": "Inakuja hivi karibuni",
+    "app_title": "The Bridge, mfukoni mwako",
+    "app_desc": "Kozi kamili inakuja kwenye iPhone na Android. Tazama masomo, fanya mazoezi na uhifadhi ulipofikia unapovuka kutoka moduli moja hadi nyingine.",
+    "app_cta": "Jiunge na orodha ya kusubiri",
+    "app_note": "Walio kwenye orodha ya kusubiri watasikia kwanza programu itakapozinduliwa.",
+    "phone_label": "Muonekano wa programu ya The Bridge",
+    "phone_hi": "Karibu tena",
+    "phone_progress": "Moduli 1 · Somo 2 kati ya 6",
+    "phone_continue": "Endelea na somo",
+    "phone_continue_meta": "Kujitambua · dak 10",
+    "phone_lesson1": "Somo 1",
+    "phone_completed": "Limekamilika",
+    "phone_lesson3": "Somo 3",
+    "phone_next": "Linalofuata",
+    "phone_quiz": "Jaribio la moduli",
+    "phone_quiz_meta": "Hufunguliwa baada ya Somo 6",
+    "phone_tag": "Inakuja",
+    "host_kicker": "Kutana na mwenyeji wako",
+    "host_title": "Masomo kutoka kwa mtu anayefundisha kama kazi yake",
+    "host_bio": "The Bridge imeandikwa na kutayarishwa na <strong>Pascal Aloo</strong>, kocha na mkufunzi wa AI na mhadhiri wa uhandisi. Kupitia Sokwe-b, anafunza mashirika kuhusu ujuzi wa kidijitali, AI na IoT. The Bridge inaleta mafundisho hayo hayo ya vitendo kwa vijana, kwa lugha rahisi na mifano kutoka nyumbani.",
+    "host_hand": "Anza na Somo 1. Vuka sehemu moja baada ya nyingine.",
+    "more_kicker": "Zaidi ya masomo",
+    "more_title": "Unahitaji msaada zaidi njiani?",
+    "notify_title": "Jiunge na orodha ya kusubiri",
+    "notify_desc": "Kuwa miongoni mwa wa kwanza kuvuka programu ya The Bridge itakapozinduliwa. Pia tutakutumia barua pepe kila somo jipya linapotoka. Hakuna barua taka.",
+    "form_name": "Jina lako",
+    "form_email": "Barua pepe yako",
+    "form_submit": "Jiunge na orodha",
+    "form_loading": "Inajiunga...",
+    "form_success": "Uko kwenye orodha ya kusubiri! Tutakutumia barua pepe mara tu programu ya The Bridge itakapozinduliwa kwenye iPhone na Android.",
+    "form_error": "Kuna hitilafu imetokea. Tafadhali jaribu tena.",
+    "form_network": "Hitilafu ya mtandao — tafadhali angalia muunganisho wako na ujaribu tena.",
+    "facts": [
+      {
+        "value": "7",
+        "label": "moduli"
+      },
+      {
+        "value": "~dak 10",
+        "label": "kwa kila somo la video"
+      },
+      {
+        "value": "Kwa kasi yako",
+        "label": "rafiki kwa wanaoanza"
+      }
+    ],
+    "why": [
+      {
+        "title": "Dakika kumi kwa wakati mmoja",
+        "desc": "Kila somo ni video fupi moja ya ubao mweupe na mwenyeji yule yule mchangamfu, ili uweze kujifunza ukiwa kwenye matatu au kati ya vipindi."
+      },
+      {
+        "title": "Anza kutoka sifuri",
+        "desc": "Hakuna lugha ngumu wala maarifa ya awali yanayohitajika. Kila wazo linaelezwa kwa mifano kutoka Kenya na Afrika Mashariki."
+      },
+      {
+        "title": "Jifunze kwa kutenda",
+        "desc": "Kila moduli inaisha kwa zoezi na jaribio fupi, ili uondoke na kitu unachoweza kutumia mara moja."
+      }
+    ],
+    "spans": [
+      {
+        "title": "Kujitambua",
+        "desc": "Uwezo, maadili na malengo yako, na jinsi yanavyoonyesha mwelekeo."
+      },
+      {
+        "title": "Ujuzi wa kidijitali",
+        "desc": "Matumizi ya kila siku, kwa kujiamini na usalama, ya zana ambazo shule na kazi sasa zinatarajia."
+      },
+      {
+        "title": "Akili bandia (AI)",
+        "desc": "AI ni nini, inafaa kwa nini, na jinsi ya kuitumia vizuri kwa masomo na kazi."
+      },
+      {
+        "title": "Chapa binafsi",
+        "desc": "Kuonyesha ulimwengu unachoweza kufanya, mtandaoni na ana kwa ana."
+      },
+      {
+        "title": "Tabianchi na uendelevu",
+        "desc": "Changamoto na fursa zinazounda mustakabali wa kizazi chako."
+      }
+    ],
+    "app_points": [
+      "Kila somo la video katika programu moja, kwenye iPhone au Android",
+      "Mazoezi na majaribio ya moduli",
+      "Maendeleo yako, yanahifadhiwa unapoendelea"
+    ],
+    "more": [
+      {
+        "title": "Mafunzo ya AI",
+        "desc": "Vipindi vya mtu mmoja kwa mmoja kuhusu zana za AI, uandishi wa maagizo na tija.",
+        "cta": "Weka kipindi →"
+      },
+      {
+        "title": "Mwongozo wa Kazi",
+        "desc": "Gundua mwelekeo unaolingana na uwezo na malengo yako.",
+        "cta": "Pata mwongozo →"
+      },
+      {
+        "title": "Kwa Mashirika",
+        "desc": "Mafunzo ya ujuzi wa kidijitali, AI na IoT kwa timu yako.",
+        "cta": "Omba mafunzo →"
+      }
+    ]
   },
   "ai": {
     "badge": "Mafunzo ya AI",

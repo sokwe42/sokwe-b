@@ -4,6 +4,16 @@ import Footer from "@/components/Footer.js";
 import BusinessForm from "@/components/BusinessForm.js";
 import "@/app/for-businesses/business.css";
 
+export async function generateMetadata({ params }) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "biz" });
+
+  return {
+    title: t("hero_title"),
+    description: t("hero_desc"),
+  };
+}
+
 export default async function ForBusinesses() {
   const t = await getTranslations("biz");
 

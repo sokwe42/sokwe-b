@@ -1,72 +1,140 @@
 {
   "nav": {
-    "explore_courses": "Explorar Cursos",
     "career_guidance": "Orientação de Carreira",
     "ai_coaching": "Coaching de IA",
-    "for_businesses": "Para Empresas",
+    "for_businesses": "Para organizações",
     "careers": "Carreiras",
+    "the_bridge": "The Bridge",
     "search_placeholder": "Pesquisar cursos..."
   },
   "home": {
-    "hero_badge": "Cursos Online para o Século 21",
-    "hero_title_invest": "Invista em",
-    "hero_skills": "Habilidades",
-    "hero_that": "Que",
-    "hero_pay_back": "Compensam",
-    "hero_desc": "A Sokwe-b Education oferece cursos de treinamento e certificações que ajudam jovens africanos a iniciar sua jornada profissional em caminhos de carreira formais e informais.",
-    "browse_courses": "Explorar Cursos",
-    "join_waitlist": "ou Entrar na Lista de Espera",
-    "rating_count": "avaliação em estrelas de 1200+ alunos",
-    "hero_card_featured": "Cursos em Destaque",
-    "hero_card_coming_soon": "Em Breve",
-    "hero_card_self_paced": "No seu ritmo",
-    "hero_explore": "Explorar Cursos →",
-    "hero_card_property": "Gestão de Propriedades e Arrendamento",
-    "hero_card_sports": "Coaching Desportivo e Gestão do Desporto",
-    "hero_card_appliance": "Curso de Reparação de Eletrodomésticos",
-    "section_start_learning": "COMECE A APRENDER HOJE",
-    "section_explore_title": "Explore habilidades que podem moldar o seu futuro",
-    "section_explore_desc": "Navegue por categorias de cursos práticos construídos em torno de objetivos de carreira reais. Comece com o que lhe interessa, depois cresça passo a passo.",
-    "view_all_courses": "Ver Todos os Cursos",
-    "explore_courses_btn": "Explorar Cursos",
-    "stat_learners": "Alunos orientados",
-    "stat_courses": "Cursos disponíveis",
-    "stat_paths": "Caminhos de carreira",
-    "stat_coaching": "Suporte de coaching",
-    "trusted_title": "Confiado por alunos, equipas e empresas em crescimento",
-    "trusted_desc": "A Sokwe-b conecta alunos com habilidades práticas e prontas para o trabalho. Podemos ajudá-lo a obter uma qualificação profissional, lançar um negócio de limpeza ou até aprender a reparar eletrodomésticos. Através de parcerias com centros de inovação, instituições académicas e comunidades comerciais, a Sokwe-b abre portas para alunos em todos os níveis.",
-    "supported_by": "Apoiado por",
-    "why_title": "Por que Sokwe-b?",
-    "why_subtitle": "Criado para todos os tipos de alunos — não apenas os formalmente qualificados",
-    "why_desc": "Quer esteja a trabalhar para um certificado profissional ou a construir um ofício do zero, combinamos descoberta de cursos, orientação de carreira e coaching de IA para o ajudar a avançar com confiança.",
-    "why_card1_title": "Caminhos formais e informais",
-    "why_card1_desc": "Os cursos abrangem programas profissionais acreditados e ofícios práticos — desde contabilidade e saúde até negócios de limpeza e reparação de eletrodomésticos.",
-    "why_card1_pill": "Todos os alunos",
-    "why_card2_title": "Habilidades do mundo real, prontas para o trabalho",
-    "why_card2_desc": "Aprenda habilidades que pode usar imediatamente — para emprego, freelancing, iniciar um ofício ou gerir o seu próprio pequeno negócio. Sem jargão, sem preenchimento.",
-    "why_card2_pill": "Ofícios e informal",
-    "why_card3_title": "A nossa orientação de carreira",
-    "why_card3_desc": "Não sabe por onde começar? O nosso coach de IA ajuda-o a identificar o caminho certo — seja um curso de limpeza de tapetes ou um diploma de gestão de projetos.",
-    "why_card3_pill": "Todos os alunos",
-    "badge_trades": "Ofícios",
-    "cat_cleaning": "Limpeza e Serviços Domésticos",
-    "cat_cleaning_desc": "Limpeza doméstica, serviços de lavandaria e gestão doméstica.",
-    "cat_repairs": "Reparações e Ofícios",
-    "cat_repairs_desc": "Reparação de aparelhos, noções de canalização, sensibilização elétrica e competências de bricolage.",
-    "cat_garden": "Jardim e Agricultura",
-    "cat_garden_desc": "Paisagismo, agricultura urbana, cultivo de culturas e manutenção de jardins.",
-    "cat_it": "TI e Software",
-    "cat_it_desc": "Desenvolvimento web, programação, sistemas e ferramentas digitais.",
-    "cat_business": "Competências Empresariais",
-    "cat_business_desc": "Empreendedorismo, marketing, vendas e liderança.",
-    "cat_data": "Dados e Análise",
-    "cat_data_desc": "Excel, SQL, ciência de dados e inteligência de negócios.",
-    "cat_ai": "IA e Ferramentas Digitais",
-    "cat_ai_desc": "Produtividade de IA, competências de prompts e automação.",
-    "cat_creative": "Competências Criativas",
-    "cat_creative_desc": "Design, criação de conteúdo, branding e mídia.",
-    "cat_career": "Preparação para a Carreira",
-    "cat_career_desc": "Elaboração de CV, entrevistas, competências no local de trabalho e crescimento."
+    "meta_title": "The Bridge — um curso de competências digitais para jovens africanos",
+    "meta_desc": "Aulas curtas em vídeo no quadro branco sobre autoconhecimento, fluência digital, IA, marca pessoal e clima. No seu ritmo e para iniciantes.",
+    "eyebrow": "Sokwe-b apresenta",
+    "app_soon": "App para iPhone e Android · Em breve",
+    "lede": "Um curso para jovens africanos que querem entrar no mundo digital com confiança. Aulas curtas no quadro branco sobre autoconhecimento, trabalhar com tecnologia e IA, construir a sua marca pessoal e cuidar do planeta.",
+    "cta_map": "Ver o mapa do curso",
+    "cta_waitlist": "Entrar na lista de espera",
+    "facts_label": "O curso num relance",
+    "board_label": "Esboço no quadro branco do apresentador do curso ao lado de uma ponte",
+    "board_note": "hoje: o que é fluência digital?",
+    "map_kicker": "Mapa do curso",
+    "map_title": "Cinco ideias, uma travessia",
+    "map_desc": "The Bridge leva-o de compreender-se a si mesmo até usar a tecnologia com propósito. Cada área abaixo é um vão da ponte.",
+    "status_label": "Estado da produção",
+    "status_ready": "Pronto",
+    "status_written": "<strong>Os 7 módulos estão escritos</strong>, com aulas, atividades e avaliações.",
+    "status_live": "Em produção",
+    "status_videos": "<strong>As aulas em vídeo</strong> estão a ser gravadas, a começar pelo Módulo 1, Aula 1.",
+    "status_soon": "Em breve",
+    "status_app": "<strong>A app The Bridge para iPhone e Android</strong>, com todas as aulas e o seu progresso num só lugar.",
+    "status_app_link": "Entrar na lista de espera",
+    "status_later": "Mais tarde",
+    "status_book": "<strong>O livro The Bridge</strong>, adaptado do curso para ler offline.",
+    "app_badge": "Em breve",
+    "app_title": "The Bridge, no seu bolso",
+    "app_desc": "O curso completo chega ao iPhone e Android. Veja as aulas, faça as atividades e mantenha o seu lugar ao passar de um módulo para o seguinte.",
+    "app_cta": "Entrar na lista de espera",
+    "app_note": "Quem está na lista de espera sabe primeiro quando a app for lançada.",
+    "phone_label": "Pré-visualização da app The Bridge",
+    "phone_hi": "Bem-vindo de volta",
+    "phone_progress": "Módulo 1 · Aula 2 de 6",
+    "phone_continue": "Continuar aula",
+    "phone_continue_meta": "Autoconhecimento · 10 min",
+    "phone_lesson1": "Aula 1",
+    "phone_completed": "Concluída",
+    "phone_lesson3": "Aula 3",
+    "phone_next": "A seguir",
+    "phone_quiz": "Questionário do módulo",
+    "phone_quiz_meta": "Desbloqueia após a Aula 6",
+    "phone_tag": "Em breve",
+    "host_kicker": "Conheça o seu apresentador",
+    "host_title": "Aulas de alguém que ensina por profissão",
+    "host_bio": "The Bridge é escrito e produzido por <strong>Pascal Aloo</strong>, coach e formador de IA e professor de engenharia. Através da Sokwe-b, forma organizações em literacia digital, IA e IoT. The Bridge leva esse mesmo ensino prático aos jovens, em linguagem simples e com exemplos de casa.",
+    "host_hand": "Comece pela Aula 1. Atravesse um vão de cada vez.",
+    "more_kicker": "Para além das aulas",
+    "more_title": "Quer mais ajuda pelo caminho?",
+    "notify_title": "Entre na lista de espera",
+    "notify_desc": "Seja dos primeiros a atravessar quando a app The Bridge for lançada. Também lhe enviaremos um e-mail sempre que uma nova aula for publicada. Sem spam.",
+    "form_name": "O seu nome",
+    "form_email": "O seu e-mail",
+    "form_submit": "Entrar na lista",
+    "form_loading": "A entrar...",
+    "form_success": "Está na lista de espera! Enviaremos um e-mail assim que a app The Bridge for lançada no iPhone e Android.",
+    "form_error": "Algo correu mal. Tente novamente.",
+    "form_network": "Erro de rede — verifique a sua ligação e tente novamente.",
+    "facts": [
+      {
+        "value": "7",
+        "label": "módulos"
+      },
+      {
+        "value": "~10 min",
+        "label": "por aula em vídeo"
+      },
+      {
+        "value": "No seu ritmo",
+        "label": "para iniciantes"
+      }
+    ],
+    "why": [
+      {
+        "title": "Dez minutos de cada vez",
+        "desc": "Cada aula é um vídeo curto no quadro branco com o mesmo apresentador simpático, para aprender num matatu ou entre aulas."
+      },
+      {
+        "title": "Comece do zero",
+        "desc": "Sem jargão e sem conhecimentos prévios. Cada ideia é explicada com exemplos do Quénia e da África Oriental."
+      },
+      {
+        "title": "Aprenda fazendo",
+        "desc": "Os módulos terminam com uma atividade e um questionário curto, para sair de cada um com algo que pode usar logo."
+      }
+    ],
+    "spans": [
+      {
+        "title": "Autoconhecimento",
+        "desc": "Os seus pontos fortes, valores e objetivos, e a direção para onde apontam."
+      },
+      {
+        "title": "Fluência digital",
+        "desc": "Uso diário, confiante e seguro, das ferramentas que a escola e o trabalho agora exigem."
+      },
+      {
+        "title": "Inteligência artificial",
+        "desc": "O que é a IA, em que é boa e como usá-la bem para estudar e trabalhar."
+      },
+      {
+        "title": "Marca pessoal",
+        "desc": "Mostrar ao mundo o que sabe fazer, online e pessoalmente."
+      },
+      {
+        "title": "Clima e sustentabilidade",
+        "desc": "Os desafios e oportunidades que moldam o futuro da sua geração."
+      }
+    ],
+    "app_points": [
+      "Todas as aulas em vídeo numa só app, no iPhone ou Android",
+      "Atividades e questionários dos módulos",
+      "O seu progresso, guardado à medida que avança"
+    ],
+    "more": [
+      {
+        "title": "Coaching de IA",
+        "desc": "Sessões individuais sobre ferramentas de IA, prompts e produtividade.",
+        "cta": "Marcar uma sessão →"
+      },
+      {
+        "title": "Orientação de carreira",
+        "desc": "Descubra a direção que combina com os seus pontos fortes e objetivos.",
+        "cta": "Obter orientação →"
+      },
+      {
+        "title": "Para organizações",
+        "desc": "Formação em literacia digital, IA e IoT para a sua equipa.",
+        "cta": "Pedir formação →"
+      }
+    ]
   },
   "ai": {
     "badge": "Coaching de IA",

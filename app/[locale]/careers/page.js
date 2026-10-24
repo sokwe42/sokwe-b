@@ -4,6 +4,16 @@ import Footer from "@/components/Footer.js";
 import JobApplicationForm from "@/components/JobApplicationForm.js";
 import "@/app/careers/careers.css";
 
+export async function generateMetadata({ params }) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "jobs" });
+
+  return {
+    title: t("hero_title"),
+    description: t("hero_desc"),
+  };
+}
+
 export default async function Careers() {
   const t = await getTranslations("jobs");
 

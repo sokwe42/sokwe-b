@@ -16,7 +16,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sokwe-b Education",
+  title: {
+    default: "Sokwe-b Education",
+    template: "%s | Sokwe-b Education",
+  },
   description: "Practical online courses and certifications for young Africans.",
 };
 
