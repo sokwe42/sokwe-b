@@ -1,0 +1,32 @@
+/* /admin: the team's view of every saved form, account and test result (ad-). */
+.ad{min-height:100vh;background:var(--mist)}
+.ad-head{background:var(--night);color:#fff;padding:28px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px}
+.ad-kicker{font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+.ad-head h1{font-weight:800;font-size:2rem;margin-top:4px}
+.ad-who{font-size:.875rem;color:var(--on-dark)}
+.ad-body{padding:28px 40px 64px;display:flex;flex-direction:column;gap:20px}
+.ad-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.br .ad-tabs a{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font-size:.875rem;font-weight:600}
+.br .ad-tabs a:hover{border-color:var(--blue)}
+.br .ad-tabs a[aria-current="page"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.ad-tabs span{font-size:.75rem;font-weight:700;background:#e8f0fe;color:var(--blue);border-radius:999px;padding:2px 8px}
+.ad-tabs a[aria-current="page"] span{background:#ffffff26;color:#fff}
+.ad-panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.ad-tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.ad-tools h2{font-size:1.5rem;color:var(--navy);margin-right:auto}
+.ad-search{display:flex;gap:8px;flex:0 1 380px}
+.ad-search input[type="search"]{flex:1 1 auto;min-width:0;height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:inherit}
+.ad-search button{height:44px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:0 16px;font:inherit;font-weight:600;cursor:pointer}
+.br .ad-csv{padding:11px 18px;font-size:.94rem;box-shadow:none}
+.ad-note{font-size:.875rem;color:var(--text)}
+.ad-empty{padding:32px 0;text-align:center;color:var(--muted)}
+.ad-scroll{overflow:auto;max-height:70vh;border:1px solid var(--line);border-radius:10px}
+.ad table{border-collapse:collapse;width:100%;font-size:.875rem}
+.ad th{position:sticky;top:0;background:var(--mist);text-align:left;font-weight:700;color:var(--ink);white-space:nowrap}
+.ad th,.ad td{padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+.ad td{color:#334155;max-width:420px;white-space:pre-wrap;overflow-wrap:anywhere}
+.ad tbody tr:hover{background:#f8fafc}
+@media (max-width:760px){
+  .ad-head,.ad-body{padding-left:20px;padding-right:20px}
+  .ad-panel{padding:16px}
+}

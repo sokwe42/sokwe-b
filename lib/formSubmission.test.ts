@@ -2,9 +2,16 @@ import { describe, expect, it, vi, beforeEach } from "vitest";
 import { z } from "zod";
 
 const appendRowMock = vi.fn();
+const saveSubmissionMock = vi.fn();
+const hasDatabaseMock = vi.fn();
 
 vi.mock("@/lib/googleSheets", () => ({
   appendRow: appendRowMock,
+}));
+
+vi.mock("@/lib/submissions", () => ({
+  saveSubmission: saveSubmissionMock,
+  hasDatabase: hasDatabaseMock,
 }));
 
 const { handleFormSubmission } = await import("@/lib/formSubmission");
@@ -26,6 +33,10 @@ describe("handleFormSubmission", () => {
   beforeEach(() => {
     appendRowMock.mockReset();
     appendRowMock.mockResolvedValue(undefined);
+    saveSubmissionMock.mockReset();
+    saveSubmissionMock.mockResolvedValue(undefined);
+    hasDatabaseMock.mockReset();
+    hasDatabaseMock.mockReturnValue(false);
   });
 
   it("appends a row and returns success for a valid payload", async () => {
@@ -69,6 +80,7 @@ describe("handleFormSubmission", () => {
 
     expect(res.status).toBe(200);
     expect(appendRowMock).not.toHaveBeenCalled();
+    expect(saveSubmissionMock).not.toHaveBeenCalled();
   });
 
   it("returns a generic 500 JSON body when the Sheets append throws", async () => {
@@ -88,6 +100,48 @@ describe("handleFormSubmission", () => {
     const data = await res.json();
     expect(data.error).toBe("Could not save. Please try again.");
     expect(data.error).not.toContain("PERMISSION_DENIED");
+  });
+
+  it("saves every field except the honeypot to the database when one is set up", async () => {
+    hasDatabaseMock.mockReturnValue(true);
+    const req = makeRequest({ name: "Jo", website: "" });
+    const res = await handleFormSubmission(req, {
+      schema,
+      sheetTab: "Widgets",
+      rateLimitKey: `test-db-${Math.random()}`,
+      mapToRow: (data) => [data.name],
+    });
+
+    expect(res.status).toBe(200);
+    expect(saveSubmissionMock).toHaveBeenCalledWith("Widgets", { name: "Jo" });
+    expect(appendRowMock).toHaveBeenCalledTimes(1);
+  });
+
+  it("still succeeds when the Sheet fails but the database saved it", async () => {
+    hasDatabaseMock.mockReturnValue(true);
+    appendRowMock.mockRejectedValue(new Error("Google Sheets append failed (503)"));
+    const res = await handleFormSubmission(makeRequest({ name: "Jo" }), {
+      schema,
+      sheetTab: "Widgets",
+      rateLimitKey: `test-sheet-down-${Math.random()}`,
+      mapToRow: (data) => [data.name],
+    });
+
+    expect(res.status).toBe(200);
+  });
+
+  it("returns 500 only when both the database and the Sheet fail", async () => {
+    hasDatabaseMock.mockReturnValue(true);
+    appendRowMock.mockRejectedValue(new Error("sheet down"));
+    saveSubmissionMock.mockRejectedValue(new Error("db down"));
+    const res = await handleFormSubmission(makeRequest({ name: "Jo" }), {
+      schema,
+      sheetTab: "Widgets",
+      rateLimitKey: `test-both-down-${Math.random()}`,
+      mapToRow: (data) => [data.name],
+    });
+
+    expect(res.status).toBe(500);
   });
 
   it("returns 400 for a malformed JSON body", async () => {

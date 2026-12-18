@@ -62,3 +62,9 @@ export type BusinessInquiryInput = z.infer<typeof businessInquirySchema>;
 export type CareerGuidanceInput = z.infer<typeof careerGuidanceSchema>;
 export type JobApplicationInput = z.infer<typeof jobApplicationSchema>;
 export type MailingListInput = z.infer<typeof mailingListSchema>;
+
+export const bulkOrderSchema = z.object({
+  name: requiredText("Name", 120),
+  email,
+  website: honeypot,
+});

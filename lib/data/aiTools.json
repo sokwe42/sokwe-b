@@ -1,0 +1,417 @@
+[
+  {
+    "id": "cat-1",
+    "title": "Chat assistants",
+    "intro": "Ask a question, get help writing, or talk an idea through. Start with one of these and learn it well.",
+    "tools": [
+      {
+        "name": "ChatGPT",
+        "company": "OpenAI",
+        "line": "Answers questions, helps you write and explains ideas. Study mode walks you through a topic step by step.",
+        "url": "https://chatgpt.com",
+        "site": "chatgpt.com",
+        "logo": ""
+      },
+      {
+        "name": "Gemini",
+        "company": "Google",
+        "line": "Works with Gmail, Docs and YouTube. Guided Learning helps you understand a topic instead of handing you the answer.",
+        "url": "https://gemini.google.com",
+        "site": "gemini.google.com",
+        "logo": ""
+      },
+      {
+        "name": "Microsoft Copilot",
+        "company": "Microsoft",
+        "line": "A general assistant that is also built into Word, Excel and PowerPoint.",
+        "url": "https://copilot.microsoft.com",
+        "site": "copilot.microsoft.com",
+        "logo": ""
+      },
+      {
+        "name": "Claude",
+        "company": "Anthropic",
+        "line": "Good for long documents, careful writing and working through problems. For users aged 18 and over.",
+        "url": "https://claude.ai",
+        "site": "claude.ai",
+        "logo": ""
+      },
+      {
+        "name": "Meta AI",
+        "company": "Meta",
+        "line": "Built into WhatsApp, Instagram and Facebook, so you can ask it things inside apps you already use.",
+        "url": "https://www.meta.ai",
+        "site": "meta.ai",
+        "logo": ""
+      },
+      {
+        "name": "Mistral Vibe",
+        "company": "Mistral AI",
+        "line": "A European assistant, formerly called Le Chat, with a free plan for chat, search and images.",
+        "url": "https://mistral.ai",
+        "site": "mistral.ai",
+        "logo": ""
+      },
+      {
+        "name": "DeepSeek",
+        "company": "DeepSeek",
+        "line": "A free assistant that is strong at maths, logic and code.",
+        "url": "https://chat.deepseek.com",
+        "site": "chat.deepseek.com",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-2",
+    "title": "Writing",
+    "intro": "Check your grammar, fix your tone and make long sentences easier to read.",
+    "tools": [
+      {
+        "name": "Grammarly",
+        "company": "Grammarly",
+        "line": "Checks spelling, grammar and tone as you type in your browser, email and documents.",
+        "url": "https://www.grammarly.com",
+        "site": "grammarly.com",
+        "logo": ""
+      },
+      {
+        "name": "QuillBot",
+        "company": "QuillBot",
+        "line": "Rewords a sentence in different ways and summarises long text.",
+        "url": "https://quillbot.com",
+        "site": "quillbot.com",
+        "logo": ""
+      },
+      {
+        "name": "LanguageTool",
+        "company": "LanguageTool",
+        "line": "A grammar checker that works in English, French, Portuguese and many other languages.",
+        "url": "https://languagetool.org",
+        "site": "languagetool.org",
+        "logo": ""
+      },
+      {
+        "name": "Hemingway Editor",
+        "company": "Hemingway",
+        "line": "Highlights long and hard-to-read sentences so you can make them clearer.",
+        "url": "https://hemingwayapp.com",
+        "site": "hemingwayapp.com",
+        "logo": ""
+      },
+      {
+        "name": "Gemini in Google Docs",
+        "company": "Google",
+        "line": "Drafts, rewrites and summarises text without leaving your document.",
+        "url": "https://workspace.google.com/products/docs/",
+        "site": "workspace.google.com",
+        "logo": ""
+      },
+      {
+        "name": "Copilot in Word",
+        "company": "Microsoft",
+        "line": "Helps you draft and improve text inside Microsoft Word.",
+        "url": "https://www.microsoft.com/microsoft-365/word",
+        "site": "microsoft.com",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-3",
+    "title": "Research and study",
+    "intro": "Find sources, understand your notes and test yourself. Always open the source and check it says what the tool claims.",
+    "tools": [
+      {
+        "name": "Perplexity",
+        "company": "Perplexity",
+        "line": "Searches the web and answers with links to where it found the information.",
+        "url": "https://www.perplexity.ai",
+        "site": "perplexity.ai",
+        "logo": ""
+      },
+      {
+        "name": "NotebookLM",
+        "company": "Google",
+        "line": "Upload your notes or a textbook chapter and ask questions. It answers from your own documents.",
+        "url": "https://notebooklm.google.com",
+        "site": "notebooklm.google.com",
+        "logo": ""
+      },
+      {
+        "name": "Consensus",
+        "company": "Consensus",
+        "line": "Searches published research papers and shows what the studies found.",
+        "url": "https://consensus.app",
+        "site": "consensus.app",
+        "logo": ""
+      },
+      {
+        "name": "Elicit",
+        "company": "Elicit",
+        "line": "Finds research papers on a question and pulls out their main findings.",
+        "url": "https://elicit.com",
+        "site": "elicit.com",
+        "logo": ""
+      },
+      {
+        "name": "Duolingo",
+        "company": "Duolingo",
+        "line": "Short daily language lessons, with AI practice for speaking and explanations.",
+        "url": "https://www.duolingo.com",
+        "site": "duolingo.com",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-4",
+    "title": "Design and images",
+    "intro": "Make posters, social posts and CV layouts. Your own ideas are still what make the work stand out.",
+    "tools": [
+      {
+        "name": "Canva",
+        "company": "Canva",
+        "line": "Templates for posters, posts, CVs and slides, with AI for images, layouts and resizing.",
+        "url": "https://www.canva.com",
+        "site": "canva.com",
+        "logo": ""
+      },
+      {
+        "name": "Microsoft Designer",
+        "company": "Microsoft",
+        "line": "Makes graphics, invitations and social posts from a short description.",
+        "url": "https://designer.microsoft.com",
+        "site": "designer.microsoft.com",
+        "logo": ""
+      },
+      {
+        "name": "Adobe Firefly",
+        "company": "Adobe",
+        "line": "Creates and edits images from a text description. The free plan has a monthly limit.",
+        "url": "https://firefly.adobe.com",
+        "site": "firefly.adobe.com",
+        "logo": ""
+      },
+      {
+        "name": "Adobe Express",
+        "company": "Adobe",
+        "line": "Quick designs, flyers and short videos, with templates and AI tools.",
+        "url": "https://www.adobe.com/express/",
+        "site": "adobe.com/express",
+        "logo": ""
+      },
+      {
+        "name": "Ideogram",
+        "company": "Ideogram",
+        "line": "Makes images from text and is good at putting readable words into a design.",
+        "url": "https://ideogram.ai",
+        "site": "ideogram.ai",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-5",
+    "title": "Video and audio",
+    "intro": "Edit videos, add captions and clean up recordings.",
+    "tools": [
+      {
+        "name": "CapCut",
+        "company": "CapCut",
+        "line": "A video editor for phone and computer with automatic captions and templates.",
+        "url": "https://www.capcut.com",
+        "site": "capcut.com",
+        "logo": ""
+      },
+      {
+        "name": "Clipchamp",
+        "company": "Microsoft",
+        "line": "A simple video editor in your browser with auto captions and text-to-voice.",
+        "url": "https://clipchamp.com",
+        "site": "clipchamp.com",
+        "logo": ""
+      },
+      {
+        "name": "Descript",
+        "company": "Descript",
+        "line": "Edit a video or podcast by editing its transcript, like a document.",
+        "url": "https://www.descript.com",
+        "site": "descript.com",
+        "logo": ""
+      },
+      {
+        "name": "ElevenLabs",
+        "company": "ElevenLabs",
+        "line": "Turns text into natural-sounding speech in many languages.",
+        "url": "https://elevenlabs.io",
+        "site": "elevenlabs.io",
+        "logo": ""
+      },
+      {
+        "name": "Runway",
+        "company": "Runway",
+        "line": "Makes and edits short video clips from text or images.",
+        "url": "https://runwayml.com",
+        "site": "runwayml.com",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-6",
+    "title": "Presentations",
+    "intro": "Turn an outline into slides, then make them your own.",
+    "tools": [
+      {
+        "name": "Gamma",
+        "company": "Gamma",
+        "line": "Builds a first set of slides or a simple web page from your outline.",
+        "url": "https://gamma.app",
+        "site": "gamma.app",
+        "logo": ""
+      },
+      {
+        "name": "Copilot in PowerPoint",
+        "company": "Microsoft",
+        "line": "Drafts slides from a document or a prompt inside PowerPoint.",
+        "url": "https://www.microsoft.com/microsoft-365/powerpoint",
+        "site": "microsoft.com",
+        "logo": ""
+      },
+      {
+        "name": "Gemini in Google Slides",
+        "company": "Google",
+        "line": "Helps you write slide text and create images inside Google Slides.",
+        "url": "https://workspace.google.com/products/slides/",
+        "site": "workspace.google.com",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-7",
+    "title": "Notes and getting organised",
+    "intro": "Keep your notes, tasks and meetings in order.",
+    "tools": [
+      {
+        "name": "Notion",
+        "company": "Notion",
+        "line": "Notes, to-do lists and projects in one place. Its AI can summarise notes and draft text.",
+        "url": "https://www.notion.com",
+        "site": "notion.com",
+        "logo": ""
+      },
+      {
+        "name": "Otter.ai",
+        "company": "Otter.ai",
+        "line": "Turns lectures, meetings and interviews into text. Always ask before you record anyone.",
+        "url": "https://otter.ai",
+        "site": "otter.ai",
+        "logo": ""
+      },
+      {
+        "name": "Fireflies.ai",
+        "company": "Fireflies.ai",
+        "line": "Joins online meetings, takes notes and lists the action points.",
+        "url": "https://fireflies.ai",
+        "site": "fireflies.ai",
+        "logo": ""
+      },
+      {
+        "name": "Todoist",
+        "company": "Todoist",
+        "line": "A to-do list app that can break a big task into smaller steps.",
+        "url": "https://www.todoist.com",
+        "site": "todoist.com",
+        "logo": ""
+      },
+      {
+        "name": "Zapier",
+        "company": "Zapier",
+        "line": "Connects your apps so repeat jobs happen on their own, like saving email attachments to a folder.",
+        "url": "https://zapier.com",
+        "site": "zapier.com",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-8",
+    "title": "Coding and building apps",
+    "intro": "Learn to code, or build a simple app or website by describing it.",
+    "tools": [
+      {
+        "name": "GitHub Copilot",
+        "company": "GitHub",
+        "line": "Suggests code as you type. Students can get it free through GitHub Education.",
+        "url": "https://github.com/features/copilot",
+        "site": "github.com",
+        "logo": ""
+      },
+      {
+        "name": "Replit",
+        "company": "Replit",
+        "line": "Write and run code in your browser, or describe an app and let it build a first version.",
+        "url": "https://replit.com",
+        "site": "replit.com",
+        "logo": ""
+      },
+      {
+        "name": "Cursor",
+        "company": "Anysphere",
+        "line": "A code editor with AI that can explain and change your code.",
+        "url": "https://cursor.com",
+        "site": "cursor.com",
+        "logo": ""
+      },
+      {
+        "name": "Lovable",
+        "company": "Lovable",
+        "line": "Builds a working website or app from a description in plain words.",
+        "url": "https://lovable.dev",
+        "site": "lovable.dev",
+        "logo": ""
+      },
+      {
+        "name": "Google Colab",
+        "company": "Google",
+        "line": "Run Python in your browser for free, with Gemini to help explain and fix code.",
+        "url": "https://colab.research.google.com",
+        "site": "colab.research.google.com",
+        "logo": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-9",
+    "title": "Jobs and careers",
+    "intro": "Write a CV, prepare for interviews and get seen by employers.",
+    "tools": [
+      {
+        "name": "LinkedIn",
+        "company": "LinkedIn",
+        "line": "Build a profile employers can find. Its AI can help write your headline and About section.",
+        "url": "https://www.linkedin.com",
+        "site": "linkedin.com",
+        "logo": ""
+      },
+      {
+        "name": "Teal",
+        "company": "Teal",
+        "line": "Tailors your CV to a job advert and tracks your applications.",
+        "url": "https://www.tealhq.com",
+        "site": "tealhq.com",
+        "logo": ""
+      },
+      {
+        "name": "Kickresume",
+        "company": "Kickresume",
+        "line": "CV and cover letter templates with an AI writer.",
+        "url": "https://www.kickresume.com",
+        "site": "kickresume.com",
+        "logo": ""
+      }
+    ]
+  }
+]

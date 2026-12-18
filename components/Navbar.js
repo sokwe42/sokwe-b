@@ -77,6 +77,7 @@ export default function Navbar() {
             <Link href="/ai-coaching" onClick={() => setOpen(false)}>{t("ai_coaching")}</Link>
             <Link href="/for-businesses" onClick={() => setOpen(false)}>{t("for_businesses")}</Link>
             <Link href="/careers" onClick={() => setOpen(false)}>{t("careers")}</Link>
+            <Link href="/the-bridge-book" onClick={() => setOpen(false)}>{t("book")}</Link>
           </nav>
 
           <div className="nav-actions">

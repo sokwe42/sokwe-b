@@ -1,0 +1,99 @@
+/* The Bridge book sales page (bk-). Loaded after resources.css, scoped under .br. */
+
+/* Hero */
+.bk-hero{background:var(--night);color:#fff;padding:88px 0 96px}
+.bk-hero-grid{display:flex;flex-wrap:wrap;align-items:center;gap:64px}
+.bk-hero-copy{flex:1 1 520px;min-width:0}
+.bk-tags{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:22px}
+.bk-presents{font-size:.8125rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--on-dark)}
+.bk-pill{font-size:.8125rem;font-weight:600;color:var(--cyan);border:1px solid #22d3ee73;border-radius:999px;padding:6px 14px}
+.bk-title{font-weight:800;font-size:clamp(3.2rem,9vw,5.25rem);line-height:.98;letter-spacing:-.02em}
+.bk-grad{background:linear-gradient(90deg,#3b82f6,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.br .bk-subtitle{font-family:var(--f-display);font-weight:600;font-size:clamp(1.25rem,2.6vw,1.625rem);line-height:1.3;color:#e2e8f0;margin-top:18px}
+.bk-hero .br-hero-lede{max-width:35rem;margin-top:22px}
+.bk-hero .br-actions{margin-top:34px}
+.br .bk-ghost{display:inline-flex;align-items:center;color:#fff;text-decoration:none;font-weight:600;font-size:1.06rem;padding:15px 25px;border-radius:12px;border:1px dashed #cbd5e199;transition:border-color .2s,color .2s}
+.br .bk-ghost:hover{border-color:var(--cyan);color:var(--cyan)}
+.bk-glance{list-style:none;margin:44px 0 0;padding:28px 0 0;border-top:1px solid #94a3b840;display:flex;flex-wrap:wrap;gap:20px 44px}
+.bk-glance li{display:flex;flex-direction:column;gap:6px}
+.bk-glance strong{font-family:var(--f-display);font-size:1.875rem}
+.bk-glance span{font-size:.8125rem;letter-spacing:.12em;text-transform:uppercase;color:var(--on-dark-muted)}
+.bk-cover-wrap{flex:0 1 380px;min-width:260px;display:flex;justify-content:center}
+.bk-cover{background:#111c2e;border-radius:22px;padding:14px;transform:rotate(2.5deg);box-shadow:0 30px 80px #0000008c}
+.bk-cover img{display:block;width:340px;max-width:100%;height:auto;border-radius:10px}
+
+/* Who it's for */
+.bk-for{display:flex;flex-direction:column;gap:48px}
+.bk-intro{max-width:760px}
+.bk-h2{font-size:clamp(2rem,4.8vw,2.875rem)}
+.bk-points{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px}
+.bk-point{display:flex;flex-direction:column;gap:12px}
+.bk-point svg{width:36px;height:36px;fill:none;stroke:var(--blue);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.bk-point h3{font-size:1.375rem;color:var(--navy)}
+.bk-point p{font-size:1rem;line-height:1.65;color:var(--text)}
+
+/* Chapters */
+.bk-center{text-align:center;margin:0 auto 52px}
+.bk-chapters{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.bk-chapter{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.bk-badge{align-self:flex-start;letter-spacing:.08em}
+.bk-chapter h3{font-size:1.25rem;line-height:1.25;color:var(--ink)}
+.bk-chapter p{font-size:.94rem;line-height:1.6;color:var(--text)}
+
+/* Quote */
+.bk-quote{background:var(--night);padding:88px 0}
+.bk-quote figure{max-width:960px;margin:0 auto;text-align:center}
+.bk-quote blockquote{margin:0;font-family:var(--f-display);font-weight:700;font-size:clamp(1.5rem,3.6vw,2.25rem);line-height:1.3;color:#fff}
+.bk-quote figcaption{margin-top:22px;font-size:1.625rem;color:var(--cyan)}
+
+/* Resources teaser */
+.bk-res-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px}
+.br .bk-res-head .br-more{text-decoration:none;font-size:1rem}
+.bk-res{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.bk-res .br-feature{box-shadow:none}
+.bk-res .br-feature h2{font-size:1.31rem}
+
+/* Get the book */
+.bk-get{background:var(--night);color:#fff;padding:96px 0}
+.bk-get-grid{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+.bk-get-copy{flex:1 1 440px;min-width:0}
+.bk-edition{display:inline-block;font-size:.8125rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#facc15;border:1px solid #facc1580;border-radius:999px;padding:6px 14px}
+.bk-get h2{font-weight:800;font-size:clamp(2rem,4.8vw,2.875rem);line-height:1.08;margin-top:18px}
+.bk-get-desc{font-size:1.06rem;line-height:1.7;color:var(--on-dark);margin-top:14px}
+.bk-available{display:flex;align-items:center;gap:14px;margin-top:22px;font-size:.875rem;color:var(--on-dark-muted)}
+.bk-amazon{height:36px;width:auto}
+.bk-amazon-sm{height:22px;width:auto}
+.bk-amazon-word{font-weight:800;letter-spacing:-.01em}
+.bk-available .bk-amazon-word{color:#fff;font-size:1.25rem}
+.bk-isbn{font-size:.875rem;line-height:1.8;color:var(--on-dark-muted);margin-top:22px}
+.bk-get-cards{flex:1 1 480px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.bk-buy{background:#0d1a2d;border:1px solid #94a3b840;border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.bk-buy h3{font-size:1.5rem}
+.bk-price{font-size:1.75rem;font-weight:700;color:var(--cyan)}
+.bk-buy-desc{font-size:.94rem;line-height:1.6;color:var(--on-dark);flex:1 1 auto}
+.br .bk-buy-btn{margin-top:8px;display:flex;align-items:center;justify-content:center;gap:8px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:1rem;padding:12px 18px;border-radius:12px;white-space:nowrap}
+.br .bk-buy-btn:hover{background:#e2e8f0;color:var(--ink)}
+.br .bk-buy-soon,.br .bk-buy-soon:hover{background:transparent;border:1px dashed #94a3b880;color:var(--on-dark-muted);font-weight:600}
+
+/* Bulk-order form */
+.bk-bulk{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;border-top:1px solid #94a3b840;padding-top:24px}
+.bk-bulk-lead{flex:1 1 100%;font-size:.94rem;color:var(--on-dark)}
+.bk-bulk label{flex:1 1 200px;display:flex;flex-direction:column;gap:6px;font-size:.875rem;color:var(--on-dark)}
+.bk-bulk input{height:48px;border-radius:10px;border:1px solid #334155;background:#0b1626;color:#fff;padding:0 14px;font:inherit;font-size:1rem}
+.bk-bulk button{height:48px;border-radius:10px;border:0;background:var(--blue);color:#fff;font-weight:700;font-size:.94rem;padding:0 20px}
+.bk-bulk button:hover{background:var(--blue-dark)}
+.bk-bulk button:disabled{opacity:.7;cursor:progress}
+.bk-bulk-error{flex:1 1 100%;font-size:.94rem;color:#fecaca}
+.bk-bulk-done{font-size:1rem;color:#bbf7d0}
+
+/* The people in the book, and the author */
+.bk-people{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.br .bk-person-place{font-size:.8125rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.bk-author{max-width:760px}
+.br .bk-author-course{margin-top:20px;font-size:1rem;line-height:1.65;color:var(--text)}
+
+@media (max-width:760px){
+  .bk-hero{padding:56px 0 72px}
+  .bk-cover{transform:none}
+  .bk-get{padding:72px 0}
+}

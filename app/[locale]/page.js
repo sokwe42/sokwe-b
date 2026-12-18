@@ -1,16 +1,16 @@
+import Image from "next/image";
 import Link from "next/link";
-import { Bricolage_Grotesque, Figtree, Caveat } from "next/font/google";
 import { getTranslations } from "next-intl/server";
 
 import Navbar from "@/components/Navbar.js";
 import Footer from "@/components/Footer.js";
 import WaitlistForm from "@/components/WaitlistForm.js";
 
-import "@/app/bridge.css";
+import { book } from "@/lib/book";
 
-const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-bh-display" });
-const body = Figtree({ subsets: ["latin"], variable: "--font-bh-body" });
-const hand = Caveat({ subsets: ["latin"], weight: "600", variable: "--font-bh-hand" });
+import { bridgeFonts } from "@/lib/fonts.js";
+
+import "@/app/bridge.css";
 
 const whyIcons = [
   <svg key="video" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="24" rx="3" /><path d="M20 17 l9 5 l-9 5 z M16 40 h16" /></svg>,
@@ -45,7 +45,7 @@ export default async function Home() {
     <>
       <Navbar />
 
-      <main className={`bh ${display.variable} ${body.variable} ${hand.variable}`}>
+      <main className={`bh ${bridgeFonts}`}>
         {/* HERO */}
         <section className="bh-hero">
           <div className="bh-wrap bh-hero-grid">
@@ -154,9 +154,27 @@ export default async function Home() {
                 </p>
               </div>
               <div className="bh-status-row">
-                <span className="bh-pill bh-pill-later">{t("status_later")}</span>
-                <p>{t.rich("status_book", { strong })}</p>
+                <span className="bh-pill bh-pill-done">{t("status_out")}</span>
+                <p>
+                  {t.rich("status_book", { strong })}{" "}
+                  <Link className="bh-inline" href="/the-bridge-book">{t("status_book_link")}</Link>
+                </p>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* THE BOOK: same cover file as the book page */}
+        <section className="bh-book" id="book">
+          <div className="bh-wrap bh-book-grid">
+            <Link className="bh-book-cover" href="/the-bridge-book" tabIndex={-1} aria-hidden="true">
+              <Image src={book.cover.src} width={book.cover.width} height={book.cover.height} alt="" sizes="(max-width: 760px) 200px, 260px" />
+            </Link>
+            <div className="bh-book-copy">
+              <p className="bh-kicker">{t("book_kicker")}</p>
+              <h2>{t("book_title")}</h2>
+              <p>{t("book_desc")}</p>
+              <Link className="bh-btn bh-btn-primary" href="/the-bridge-book">{t("book_cta")}</Link>
             </div>
           </div>
         </section>

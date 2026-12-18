@@ -4,6 +4,7 @@
     "ai_coaching": "AI Coaching",
     "for_businesses": "For Organisations",
     "careers": "Careers",
+    "book": "The Book",
     "the_bridge": "The Bridge",
     "search_placeholder": "Search courses..."
   },
@@ -29,8 +30,13 @@
     "status_soon": "Coming soon",
     "status_app": "<strong>The Bridge app for iPhone and Android</strong>, with every lesson and your progress in one place.",
     "status_app_link": "Join the waitlist",
-    "status_later": "Coming later",
-    "status_book": "<strong>The Bridge book</strong>, adapted from the course for reading offline.",
+    "status_out": "Published",
+    "status_book": "<strong>The Bridge book</strong>, the course in a form you can keep, mark up and read offline. Paperback and Kindle ebook.",
+    "status_book_link": "About the book",
+    "book_kicker": "The book",
+    "book_title": "The Bridge, as a book",
+    "book_desc": "The course in a form you can keep, mark up and read offline: eight chapters, the 40-statement colour test and a one-page plan for your next step. Paperback and Kindle ebook.",
+    "book_cta": "About the book",
     "app_badge": "Coming soon",
     "app_title": "The Bridge, in your pocket",
     "app_desc": "The full course is coming to iPhone and Android. Watch lessons, do the activities and keep your place as you cross from one module to the next.",
@@ -289,6 +295,9 @@
   "footer": {
     "address_title": "Our Address",
     "resources_title": "Resources",
+    "link_book": "The Bridge book",
+    "link_resources": "The Bridge Resources",
+    "link_test": "Personality test",
     "link_sustainability": "Sustainability Mission",
     "link_privacy": "Privacy Policy",
     "link_data": "Data Controller",
@@ -345,5 +354,448 @@
     "closing_desc": "If you are not sure which course fits you, our career guidance and AI coaching tools can help you discover the best direction based on your interests and goals.",
     "career_btn": "Get Career Guidance",
     "ai_btn": "Try AI Coaching"
+  },
+  "resources": {
+    "meta_title": "The Bridge Resources",
+    "meta_desc": "Free tools to help you work out your next step: a personality colours test, a one-page plan, AI tools and the sources behind our facts.",
+    "crumb_home": "The Bridge",
+    "crumb_resources": "Resources",
+    "crumb_hub": "The Bridge Resources",
+    "hand": "Free for everyone",
+    "title": "The Bridge Resources",
+    "lede": "Free tools to help you work out your next step. Find your personality colours, print your plan, pick AI tools worth your time and see where our facts and figures come from.",
+    "card_test_title": "Personality colours test",
+    "card_test_desc": "Rate 40 statements and find out if you lean Red, Yellow, Green or Blue.",
+    "card_test_more": "Take the test",
+    "card_plan_title": "Bridge Plan",
+    "card_plan_desc": "A one-page plan for the next 30 days, 12 months and 3 to 5 years.",
+    "card_plan_more": "Download the plan",
+    "card_tools_title": "AI tools",
+    "card_tools_desc": "Free and low-cost tools for study, writing, design, video, coding and finding work.",
+    "card_tools_more": "See the tools",
+    "card_sources_title": "Sources",
+    "card_sources_desc": "Where our facts and figures come from, with links to the original research.",
+    "card_sources_more": "Check the sources",
+    "plan_hand": "Your one-page Bridge Plan",
+    "plan_title": "Put your plan on one page",
+    "plan_desc": "Print it on A4 and fill it in by hand. Keep it somewhere you will see it, and look at it again every three months. Your plan will change, and that is normal.",
+    "plan_cta": "Download the plan (PDF, A4)",
+    "plan_note": "No printer? Copy the headings into a notebook.",
+    "plan_sheet_label": "What goes on the plan",
+    "plan_steps": [
+      "Who I am",
+      "Where I am now",
+      "My direction for the next 12 months",
+      "My two biggest gaps",
+      "Next 30 days",
+      "Next 12 months: three milestones",
+      "Next 3 to 5 years",
+      "If… then: obstacles and plans",
+      "My support and review dates"
+    ],
+    "sources_hand": "Check the numbers",
+    "sources_title": "Sources",
+    "sources_desc": "Figures go out of date. Before you make a decision based on one, follow the link to the original research and look for the latest number.",
+    "sources_count": "{chapters} · {count} sources",
+    "sources_more": "See sources",
+    "help_hand": "You are not alone",
+    "help_title": "Need someone to talk to?",
+    "help_desc": "Talking to someone you trust, like a family member, teacher or faith leader, is a good first step. Free and confidential help is also available in most countries. If you or someone you know is in danger right now, go to the nearest hospital.",
+    "help_1_title": "Find A Helpline",
+    "help_1_desc": "Checked helplines in more than 175 countries, by phone, text or chat.",
+    "help_2_title": "Befrienders Worldwide",
+    "help_2_desc": "Emotional support centres around the world. Find the one nearest to you.",
+    "new_tab": "(opens in a new tab)"
+  },
+  "tools": {
+    "meta_title": "AI tools worth knowing",
+    "meta_desc": "44 AI tools for study, writing, design, video, coding and finding work, checked every few months.",
+    "crumb": "AI tools",
+    "hand": "{tools} tools in {groups} groups",
+    "reviewed": "Last reviewed: {date}",
+    "title": "AI tools worth knowing",
+    "lede": "New AI tools come out every month, and some disappear just as fast. This list covers the ones we suggest for study, work and starting a business. We check it every few months.",
+    "jump_label": "Tool groups",
+    "count": "{count, plural, one {# tool} other {# tools}}",
+    "tips_hand": "Before you sign up",
+    "tips_title": "Cost, age limits and checking the answers",
+    "tip_1_title": "Start with the free plan",
+    "tip_1_desc": "Most of these tools have a free plan that is enough for school and everyday work. Only pay if you keep running out.",
+    "tip_2_title": "Learn one tool first",
+    "tip_2_desc": "Use one chat assistant every day for two weeks. When it feels normal, add another. Trying ten at once means you learn none of them well.",
+    "tip_3_title": "Check the age limit",
+    "tip_3_desc": "Most tools need you to be at least 13, and many need a parent’s permission if you are under 18. Some are for adults only. Read the terms before you sign up.",
+    "tip_4_title": "Open the source",
+    "tip_4_desc": "AI tools can get facts wrong, even when they link to a source. For anything important, open the link and read it yourself.",
+    "missing": "Is a tool missing, or has one changed or shut down? Email <mail>info@sokwe-b.com</mail>. No company pays to be on this list."
+  },
+  "sources": {
+    "meta_title": "Sources",
+    "meta_desc": "The studies, reports and articles behind the facts and figures we use in The Bridge, with links to each one.",
+    "crumb": "Sources",
+    "hand": "Check the numbers",
+    "checked": "Last checked: {date}",
+    "title": "Sources",
+    "lede": "These are the studies, reports and articles behind the facts and figures we use in The Bridge. Numbers change, so follow the link and check the latest figure before you rely on it.",
+    "jump_label": "Topics",
+    "count": "{chapters} · {count} sources",
+    "band_title": "Seen a newer figure?",
+    "band_desc": "We check this page every few months. If a link has stopped working or a newer number is out, let us know and we will update it.",
+    "band_cta": "Email info@sokwe-b.com"
+  },
+  "test": {
+    "meta_title": "Personality colours test",
+    "meta_desc": "Rate 40 short statements and find out if you lean Red, Yellow, Green or Blue. Free, about 10 minutes.",
+    "crumb": "Personality colours test",
+    "intro_hand": "Free, about 10 minutes",
+    "intro_title": "Find your personality colours",
+    "intro_lede": "Rate 40 short statements about how you usually act. You will see which of four colours you lean towards: Red, Yellow, Green or Blue. You don’t need an account to take the test.",
+    "start": "Start the test",
+    "resume": "Carry on from statement {num}",
+    "quad": {
+      "r": "Fast and task-focused",
+      "y": "Fast and people-focused",
+      "b": "Steady and task-focused",
+      "g": "Steady and people-focused"
+    },
+    "steps": [
+      {
+        "title": "Rate 40 statements",
+        "desc": "Give each one a score from 1 (not like me at all) to 5 (very much like me). Think of an ordinary day, not your best or your worst."
+      },
+      {
+        "title": "Sign in at the end",
+        "desc": "When you finish, sign in with Google or your email to see your results. We also email you a copy so you can come back to it."
+      },
+      {
+        "title": "Read your four scores",
+        "desc": "You get your main colour, your second colour, the one that takes you most effort, and a few things to try."
+      }
+    ],
+    "intro_note": "There are no right or wrong answers, and every colour has real strengths. Answer as you are, not as you wish you were or as other people would like you to be.",
+    "progress": "Statement {num} of 40",
+    "answered": "{count} answered",
+    "prompt": "How true is this of you on an ordinary day?",
+    "rating_label": "Your rating",
+    "labels": [
+      "Not like me at all",
+      "Rarely like me",
+      "Sometimes",
+      "Often like me",
+      "Very much like me"
+    ],
+    "back": "Back",
+    "pick_hint": "Pick a number to move on",
+    "gate_hand": "All 40 done",
+    "gate_title": "Your colours are ready",
+    "gate_lede": "Sign in to see your results. We will save them to your account and email you a copy. Your answers stay on this device until you sign in.",
+    "gate_form_title": "Sign in to get your results",
+    "google": "Continue with Google",
+    "or": "or",
+    "email_label": "Your email",
+    "email_cta": "Email me a sign-in link",
+    "email_sending": "Sending…",
+    "email_sent": "Check your inbox. We sent a sign-in link to {email}. Open it on this device to see your results.",
+    "email_error": "We could not send the link. Check the address and try again.",
+    "gate_note": "New here? Signing in creates a free Sokwe-b account. We only email you about The Bridge if you ask us to.",
+    "saving": "Saving your results…",
+    "save_error": "We could not save your results. Your answers are still on this device. Refresh the page to try again.",
+    "result_title": "Your personality colours",
+    "again": "Take the test again",
+    "emailed": "We have emailed a copy of these results to <strong>{email}</strong>.",
+    "main_label": "Your main colour",
+    "role_line": "The {role}",
+    "drive_label": "What drives you",
+    "question_label": "The question you ask first",
+    "scores_title": "Your four scores",
+    "score_line": "{total} of 50 · {level}",
+    "levels": {
+      "very_strong": "very strong",
+      "clear": "clear",
+      "moderate": "moderate",
+      "low": "low"
+    },
+    "shape": {
+      "clear": "You have a clear main colour.",
+      "blend": "Your top two scores are close, so you are a blend of both colours.",
+      "balanced": "Your four scores are close together, so you probably adapt easily to different situations."
+    },
+    "opposites": "Your top two colours sit opposite each other on the map, so you may act quite differently at home, at school and at work.",
+    "map_title": "Where you sit on the map",
+    "map_task": "Task first",
+    "map_people": "People first",
+    "map_line": "Pace {pace} (up is faster) · Focus {focus} (right is more people-focused)",
+    "map_label": "Colour map with your mark at pace {pace} and focus {focus}",
+    "second_label": "Second colour",
+    "second_lead": "This shapes how your main colour shows up.",
+    "stretch_label": "Stretch colour",
+    "stretch_desc": "This style takes you the most effort. It often points to the people you find hardest to work with, and to the skills that would help you grow most.",
+    "tips_title": "Things to try as a {name}",
+    "disclaimer": "This test is for reflection, not a scientific diagnosis. Colour models are simpler than research-based tests such as the Big Five, so never use a result on its own to choose a career or judge what someone can do. Talk it over with someone who knows you well.",
+    "email_subject": "Your personality colours",
+    "email_hello": "Here are your personality colours from the Sokwe-b test.",
+    "email_totals": "Your four scores",
+    "email_main": "Your main colour: {name}, the {role}",
+    "email_tips": "Things to try",
+    "email_link": "See your full results",
+    "email_footer": "You got this email because you took the personality colours test on sokwe-b.com.",
+    "statements": [
+      "I check my work carefully for mistakes before I hand it in.",
+      "Being around lots of people gives me energy.",
+      "I make decisions quickly, even when I do not have all the information.",
+      "People often come to me when they need someone to listen.",
+      "In a group assignment, I naturally take charge when no one else does.",
+      "I like to have a clear plan before I start a task.",
+      "I would rather keep the peace than win an argument.",
+      "I can usually get other people excited about an idea.",
+      "I notice quickly when someone in a group is upset or left out.",
+      "I get impatient when a discussion moves too slowly.",
+      "I find it easy to start a conversation with someone I have just met.",
+      "I want to see facts or evidence before I accept a new idea.",
+      "I come up with new ideas faster than I can act on them.",
+      "I am patient with people who need more time to understand something.",
+      "I can spend a long time on a task because I want it to be just right.",
+      "I say exactly what I think, even when it is not what people want to hear.",
+      "I notice small errors that other people miss.",
+      "I play to win, whether it is a game, a debate or a class ranking.",
+      "I enjoy being the one who speaks in front of a group.",
+      "Before I agree to a decision, I think about how it will affect the people involved.",
+      "I enjoy a tough challenge that other people think is too hard.",
+      "I like to keep plans flexible so I can follow what feels exciting.",
+      "I like working in a calm, cooperative atmosphere more than a competitive one.",
+      "In a discussion, I prefer to think things through before I speak.",
+      "I am happy to support a team quietly without being its leader.",
+      "I keep my notes, files and belongings well organised.",
+      "I judge a good day by how much I got done.",
+      "I get bored quickly with routine, repetitive tasks.",
+      "I would rather lead a project than follow someone else’s plan.",
+      "I like to have time to get used to a big change before it happens.",
+      "I usually look on the bright side, even when things go wrong.",
+      "I ask many questions so I can fully understand how something works.",
+      "Being recognised in front of others motivates me.",
+      "I work best when I have clear instructions about what is expected.",
+      "I find it hard to say “no” when someone asks me for help.",
+      "I am comfortable disagreeing openly with someone in authority.",
+      "I keep the same close friends for many years.",
+      "I explain things best through stories and examples.",
+      "When something goes wrong, I want to act on it immediately.",
+      "I would rather finish one task properly than rush through several."
+    ],
+    "colours": {
+      "r": {
+        "name": "Red",
+        "role": "Driver",
+        "drive": "Results, challenge and being in control of where things are going.",
+        "question": "What is the goal, and how fast can we get there?",
+        "about": "You move fast and focus on the task. When you see a goal, you go for it, often before others have finished talking. People rely on you to make the call when everyone else is unsure.",
+        "short": "Red adds speed, decisions and a push for results.",
+        "tips": [
+          "Ask for other people’s views before you decide.",
+          "Let people finish their sentence before you answer.",
+          "Say thank you out loud, especially to the quiet ones."
+        ]
+      },
+      "y": {
+        "name": "Yellow",
+        "role": "Influencer",
+        "drive": "Connection, recognition, fun and new ideas.",
+        "question": "Who is involved, and how can we make this exciting?",
+        "about": "You move fast and focus on people. You make friends easily, think out loud and can get a room excited about an idea that did not exist ten minutes ago.",
+        "short": "Yellow adds energy, ideas and an easy way with people.",
+        "tips": [
+          "Finish one thing before you start the next. Park new ideas on a list.",
+          "Write down every promise you make, with a date.",
+          "Back up your ideas with a few facts."
+        ]
+      },
+      "g": {
+        "name": "Green",
+        "role": "Supporter",
+        "drive": "Harmony, belonging, stability and helping others.",
+        "question": "How will this affect the people involved?",
+        "about": "You take things steadily and focus on people. You listen without rushing, notice who has been left out and often hold a group together without anyone seeing it.",
+        "short": "Green adds patience, care and steadiness.",
+        "tips": [
+          "Say what you think early, even if you say it quietly.",
+          "Practise saying no to small requests.",
+          "Deal with small disagreements before they grow."
+        ]
+      },
+      "b": {
+        "name": "Blue",
+        "role": "Analyst",
+        "drive": "Accuracy, quality and getting things right.",
+        "question": "How do we know it is right?",
+        "about": "You take things steadily and focus on the task. You check the details, ask good questions and set high standards for your work.",
+        "short": "Blue adds care, accuracy and a plan.",
+        "tips": [
+          "Match your effort to the task. Not everything needs to be perfect.",
+          "Share early drafts instead of waiting until the work is finished.",
+          "Say what is good before you say what is wrong."
+        ]
+      }
+    }
+  },
+  "account": {
+    "meta_title": "Your account",
+    "title": "Your Sokwe-b account",
+    "signed_in_as": "Signed in as {email}",
+    "sign_out": "Sign out",
+    "sign_in_title": "Sign in",
+    "sign_in_lede": "Sign in with Google or get a link by email. New emails create a free account.",
+    "check_email": "Check your inbox for a sign-in link. You can close this tab.",
+    "error": "Sign-in did not work. Try again, or use the other option.",
+    "test_link": "See your personality colours",
+    "resources_link": "Go to The Bridge Resources"
+  },
+  "book": {
+    "meta_title": "The Bridge book",
+    "meta_desc": "The Bridge: Crossing from Who You Are to Who You Are Becoming. A guide for teenagers and young adults leaving school. Paperback and Kindle ebook on Amazon.",
+    "presents": "Sokwe-b Education presents",
+    "format_pill": "The book · Print and ebook",
+    "lede": "You can pass every exam and still be left behind. The Bridge is a guide for teenagers and young adults who are leaving school and want to know what to do next. It covers how to know your strengths, how to use AI well and how to show people what you can do.",
+    "cta_get": "Get the book",
+    "cta_inside": "See what's inside",
+    "glance_label": "The book at a glance",
+    "glance": [
+      {
+        "value": "8",
+        "label": "chapters"
+      },
+      {
+        "value": "40",
+        "label": "statement colour test"
+      },
+      {
+        "value": "2",
+        "label": "paperback and ebook"
+      }
+    ],
+    "cover_alt": "Cover of The Bridge by Pascal Aloo: a young person walking across a bridge over water at sunset",
+    "for_hand": "Who it's for",
+    "for_title": "When school stops telling you what comes next",
+    "for_desc": "Many parents ask the same question: when school ends, will my child know how to choose for themselves? The Bridge is written for young people in Kenya, across Africa and in other developing countries who are asking that question for themselves.",
+    "for_points": [
+      {
+        "title": "Know who you are",
+        "desc": "Take the colour test, find your strengths and decide what matters to you."
+      },
+      {
+        "title": "Build real skills",
+        "desc": "Stay safe online, use AI tools properly and build a profile that employers can find."
+      },
+      {
+        "title": "Leave with a plan",
+        "desc": "At the end you write a one-page plan for the next month, the next year and the next few years."
+      }
+    ],
+    "inside_hand": "What's inside",
+    "inside_title": "What’s inside the book",
+    "inside_desc": "It starts with you, then looks at the world you are moving into, the skills you will need and the work you could do.",
+    "chapters": [
+      {
+        "n": "01",
+        "title": "Who You Are",
+        "text": "Discovering your natural style with the four-colour test, and learning to work well with people whose style is different from yours."
+      },
+      {
+        "n": "02",
+        "title": "Who You Are Becoming",
+        "text": "Mindset, values, confidence and communication: the inner work and the outer skills that turn who you are into who you are becoming."
+      },
+      {
+        "n": "03",
+        "title": "Understanding the Modern World",
+        "text": "The five forces shaping the world you are stepping into, and your place in it."
+      },
+      {
+        "n": "04",
+        "title": "Digital Essentials",
+        "text": "The everyday tools and habits that make you capable, credible and safe online."
+      },
+      {
+        "n": "05",
+        "title": "Artificial Intelligence",
+        "text": "What AI is, how it works, and how to think clearly about the most powerful technology of your lifetime."
+      },
+      {
+        "n": "06",
+        "title": "Taking Advantage of Artificial Intelligence",
+        "text": "Putting AI to work for your learning, your career and your ideas, while staying firmly in control."
+      },
+      {
+        "n": "07",
+        "title": "Your Professional Presence",
+        "text": "Building an online presence that tells the truth about who you are becoming, without risking your safety."
+      },
+      {
+        "n": "08",
+        "title": "A Planet Worth Building For",
+        "text": "Understanding the climate challenge clearly and finding your own place in the work of meeting it."
+      },
+      {
+        "n": "+",
+        "title": "Your Bridge Plan",
+        "text": "Turning everything you have learnt into a one-page plan for the next stage of your life."
+      }
+    ],
+    "quote": "“The bridge is not the destination. It is how you get to where you are going. What you build on the other side is up to you.”",
+    "quote_by": "Pascal Aloo, The Bridge",
+    "people_hand": "Who you travel with",
+    "people_title": "Three young people, three cities",
+    "people_desc": "Their stories are fictional, but the situations they face are real ones that young people across the developing world meet every day.",
+    "people": [
+      {
+        "name": "Leah",
+        "place": "Kisumu, Kenya",
+        "desc": "A 22-year-old designer who learns to pitch to a client abroad, stands by her values and plans a small design studio of her own."
+      },
+      {
+        "name": "Rafa",
+        "place": "Cebu, the Philippines",
+        "desc": "A new operations assistant at a tourism company who learns the digital basics on the job, stops a voice-clone scam and uses AI to win a promotion."
+      },
+      {
+        "name": "Nusrat",
+        "place": "Dhaka, Bangladesh",
+        "desc": "An environmental science student who turns an empty search result into a professional profile, and a monsoon internship into a career in climate work."
+      }
+    ],
+    "author_hand": "About the author",
+    "author_bio": "Pascal Aloo is an educator and the founder of an international education start-up. Over the past decade he has worked with thousands of young people and studied the habits of those who went on to build distinguished careers and ventures of their own. One pattern stood out: they learn to trust their judgement, adapt when circumstances change and show others what they can do. He wrote The Bridge to give young people practical tools to build those habits and compete globally.",
+    "author_course": "The Bridge began as a course. The video lessons are being recorded now, starting with Module 1.",
+    "author_course_link": "See the course",
+    "res_hand": "Free for everyone",
+    "res_title": "The Bridge Resources",
+    "res_desc": "Free tools you can use with or without the book.",
+    "res_all": "All resources",
+    "res_test_desc": "40 statements, about 10 minutes. Find out if you lean Red, Yellow, Green or Blue.",
+    "res_test_more": "Take the test",
+    "res_plan_desc": "A one-page plan you can print and fill in.",
+    "res_plan_more": "Download",
+    "res_tools_desc": "Free and low-cost AI tools for study, work and starting a business, checked every few months.",
+    "res_tools_more": "See the list",
+    "res_sources_desc": "Links to the research behind our facts and figures.",
+    "res_sources_more": "Check the sources",
+    "edition": "First edition · {year}",
+    "get_title": "Get the book",
+    "get_desc": "Published by Sokwe-b Education. Buy the paperback or the Kindle ebook on Amazon.",
+    "available_on": "Available on",
+    "isbn_print": "Print ISBN {isbn}",
+    "isbn_ebook": "Ebook ISBN {isbn}",
+    "paperback": "Paperback",
+    "paperback_desc": "Shipped by Amazon.",
+    "ebook": "Kindle ebook",
+    "ebook_desc": "Read on a Kindle, or in the free Kindle app on your phone or laptop.",
+    "buy_on": "Buy on",
+    "coming_soon": "Link coming soon",
+    "bulk_lead": "Buying for a school or group? Leave your details and we will get in touch about bulk orders.",
+    "bulk_name": "Your name",
+    "bulk_email": "Your email",
+    "bulk_send": "Send",
+    "bulk_sending": "Sending…",
+    "bulk_thanks": "Thank you. We will be in touch about your order soon.",
+    "bulk_error": "Something went wrong. Please try again.",
+    "bulk_network": "Network error. Check your connection and try again."
   }
 }

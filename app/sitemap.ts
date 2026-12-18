@@ -10,6 +10,11 @@ const paths = [
   "/for-businesses",
   "/career-guidance",
   "/ai-coaching",
+  "/resources",
+  "/resources/current-ai-tools",
+  "/resources/sources",
+  "/personality-test",
+  "/the-bridge-book",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -23,6 +28,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       });
     }
   }
+
+  // Not locale-prefixed: served straight from public/.
+  entries.push({
+    url: `${SITE_URL}/resources/the-bridge-plan.pdf`,
+    lastModified: new Date(),
+  });
 
   return entries;
 }

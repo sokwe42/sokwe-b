@@ -1,5 +1,6 @@
 import type { ZodType } from "zod";
 import { appendRow } from "@/lib/googleSheets";
+import { hasDatabase, saveSubmission } from "@/lib/submissions";
 import { getClientIp, rateLimit } from "@/lib/rateLimit";
 
 const RATE_LIMIT_MAX = 5;
@@ -40,15 +41,24 @@ export async function handleFormSubmission<T extends { website?: string }>(
   }
 
   if (parsed.data.website) {
-    // Honeypot tripped: pretend success so bots don't retry, skip the sheet write.
+    // Honeypot tripped: pretend success so bots don't retry, and save nothing.
     return Response.json({ success: true });
   }
 
-  try {
-    const timestamp = new Date().toISOString();
-    await appendRow(sheetTab, [timestamp, ...mapToRow(parsed.data)]);
-  } catch (err) {
-    console.error(`${sheetTab} append failed:`, err);
+  // The database is the permanent record; the Sheet is a copy the team can open.
+  // Both are written, and the submission counts as saved if either succeeds.
+  const fields: Record<string, unknown> = { ...parsed.data };
+  delete fields.website;
+  const timestamp = new Date().toISOString();
+  const writes: Promise<void>[] = [appendRow(sheetTab, [timestamp, ...mapToRow(parsed.data)])];
+  if (hasDatabase()) writes.push(saveSubmission(sheetTab, fields));
+
+  const results = await Promise.allSettled(writes);
+  for (const r of results) {
+    if (r.status === "rejected") console.error(`${sheetTab} save failed:`, r.reason);
+  }
+
+  if (results.every((r) => r.status === "rejected")) {
     return Response.json({ error: "Could not save. Please try again." }, { status: 500 });
   }
 

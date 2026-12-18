@@ -12,16 +12,42 @@ function getAuthClient(): JWT {
   });
 }
 
+// Reads every row of a tab, header row included. `revalidateSeconds` caches the
+// response so a page can read the sheet without calling Google on every visit.
+export async function readRows(sheetTab: string, revalidateSeconds = 3600): Promise<string[][]> {
+  const spreadsheetId = process.env.GOOGLE_SHEET_ID;
+  const range = encodeURIComponent(`${sheetTab}!A:Z`);
+  const url = `https://sheets.googleapis.com/v4/spreadsheets/${spreadsheetId}/values/${range}`;
+
+  const authHeaders = await getAuthClient().getRequestHeaders();
+
+  const res = await fetch(url, {
+    headers: authHeaders,
+    next: { revalidate: revalidateSeconds },
+  });
+
+  if (!res.ok) {
+    const body = await res.text();
+    throw new Error(`Google Sheets read failed (${res.status}): ${body}`);
+  }
+
+  const data: { values?: string[][] } = await res.json();
+  return data.values ?? [];
+}
+
 export async function appendRow(sheetTab: string, row: (string | number)[]): Promise<void> {
   const spreadsheetId = process.env.GOOGLE_SHEET_ID;
   const range = encodeURIComponent(`${sheetTab}!A:Z`);
   const url = `https://sheets.googleapis.com/v4/spreadsheets/${spreadsheetId}/values/${range}:append?valueInputOption=USER_ENTERED&insertDataOption=INSERT_ROWS`;
 
-  const authHeaders = await getAuthClient().getRequestHeaders();
+  // getRequestHeaders() returns a Headers object. Spreading it into a plain
+  // object drops every entry, Authorization included, so copy it instead.
+  const headers = new Headers(await getAuthClient().getRequestHeaders());
+  headers.set("Content-Type", "application/json");
 
   const res = await fetch(url, {
     method: "POST",
-    headers: { ...authHeaders, "Content-Type": "application/json" },
+    headers,
     body: JSON.stringify({ values: [row] }),
   });
 

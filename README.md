@@ -34,3 +34,13 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## The Bridge pages
+
+- `/resources`, `/resources/current-ai-tools`, `/resources/sources`: printed in the book, so these addresses must never change.
+- **AI tools** are read from the "AI Tools" tab of the Google Sheet (columns: Group, Name, Company, One line, Link, Link text, Logo, Updated). `scripts/ai-tools-sheet.csv` seeds it. Logos go in `public/logos/tools/`. If the sheet can't be read, the list in `lib/data/aiTools.json` is shown.
+- **Sources** live in `lib/data/sources.json`. Update the date in `app/[locale]/resources/sources/page.js` when you check the links.
+- **Bridge Plan PDF:** edit `scripts/bridge-plan/plan.html`, then run `scripts/build-plan-pdf.sh`.
+- **Personality test** needs the sign-in, database and email variables in `.env.example`. Run `npx drizzle-kit migrate` once to create the tables.
+- **Book page:** fill in prices, Amazon links and delivery in `lib/book.ts`. `LAUNCH_CHECK=1 npm test` lists anything still missing.
+- **Bulk orders** go to a "Bulk Orders" tab in the Google Sheet.

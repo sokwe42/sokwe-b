@@ -33,10 +33,13 @@ export default function Footer() {
         {/* RESOURCES */}
         <div className="footer-links">
           <h4>{t("resources_title")}</h4>
+          <Link href="/the-bridge-book">{t("link_book")}</Link>
+          <Link href="/resources">{t("link_resources")}</Link>
+          <Link href="/personality-test">{t("link_test")}</Link>
           <Link href="/">{t("link_sustainability")}</Link>
           <Link href="/">{t("link_privacy")}</Link>
           <Link href="/">{t("link_data")}</Link>
-          <Link href="/">{t("link_contact")}</Link>
+          <a href="#contact">{t("link_contact")}</a>
         </div>
 
         {/* MAP */}

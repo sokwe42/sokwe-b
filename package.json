@@ -9,15 +9,23 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "check:forms": "node --env-file=.env.local scripts/check-forms.mjs"
   },
   "dependencies": {
+    "@auth/drizzle-adapter": "^1.11.3",
+    "@neon/config": "^1.16.0",
+    "@neon/env": "^2.1.27",
+    "@neondatabase/serverless": "^1.2.2",
+    "drizzle-orm": "^0.45.4",
     "google-auth-library": "^10.9.0",
     "lucide-react": "^1.14.0",
-    "next": "16.2.4",
+    "next": "16.5.3",
+    "next-auth": "5.0.0-beta.32",
     "next-intl": "^4.13.0",
     "react": "19.2.4",
     "react-dom": "19.2.4",
+    "resend": "^6.48.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
@@ -25,8 +33,9 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "drizzle-kit": "^0.31.11",
     "eslint": "^9",
-    "eslint-config-next": "16.2.4",
+    "eslint-config-next": "16.5.3",
     "tailwindcss": "^4",
     "typescript": "^5",
     "vitest": "^4.1.10"

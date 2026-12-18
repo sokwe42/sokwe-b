@@ -1,0 +1,45 @@
+Group,Name,Company,One line,Link,Link text,Logo,Updated
+Chat assistants,ChatGPT,OpenAI,"Answers questions, helps you write and explains ideas. Study mode walks you through a topic step by step.",https://chatgpt.com,chatgpt.com,,2026-12-16
+Chat assistants,Gemini,Google,"Works with Gmail, Docs and YouTube. Guided Learning helps you understand a topic instead of handing you the answer.",https://gemini.google.com,gemini.google.com,,2026-12-16
+Chat assistants,Microsoft Copilot,Microsoft,"A general assistant that is also built into Word, Excel and PowerPoint.",https://copilot.microsoft.com,copilot.microsoft.com,,2026-12-16
+Chat assistants,Claude,Anthropic,"Good for long documents, careful writing and working through problems. For users aged 18 and over.",https://claude.ai,claude.ai,,2026-12-16
+Chat assistants,Meta AI,Meta,"Built into WhatsApp, Instagram and Facebook, so you can ask it things inside apps you already use.",https://www.meta.ai,meta.ai,,2026-12-16
+Chat assistants,Mistral Vibe,Mistral AI,"A European assistant, formerly called Le Chat, with a free plan for chat, search and images.",https://mistral.ai,mistral.ai,,2026-12-16
+Chat assistants,DeepSeek,DeepSeek,"A free assistant that is strong at maths, logic and code.",https://chat.deepseek.com,chat.deepseek.com,,2026-12-16
+Writing,Grammarly,Grammarly,"Checks spelling, grammar and tone as you type in your browser, email and documents.",https://www.grammarly.com,grammarly.com,,2026-12-16
+Writing,QuillBot,QuillBot,Rewords a sentence in different ways and summarises long text.,https://quillbot.com,quillbot.com,,2026-12-16
+Writing,LanguageTool,LanguageTool,"A grammar checker that works in English, French, Portuguese and many other languages.",https://languagetool.org,languagetool.org,,2026-12-16
+Writing,Hemingway Editor,Hemingway,Highlights long and hard-to-read sentences so you can make them clearer.,https://hemingwayapp.com,hemingwayapp.com,,2026-12-16
+Writing,Gemini in Google Docs,Google,"Drafts, rewrites and summarises text without leaving your document.",https://workspace.google.com/products/docs/,workspace.google.com,,2026-12-16
+Writing,Copilot in Word,Microsoft,Helps you draft and improve text inside Microsoft Word.,https://www.microsoft.com/microsoft-365/word,microsoft.com,,2026-12-16
+Research and study,Perplexity,Perplexity,Searches the web and answers with links to where it found the information.,https://www.perplexity.ai,perplexity.ai,,2026-12-16
+Research and study,NotebookLM,Google,Upload your notes or a textbook chapter and ask questions. It answers from your own documents.,https://notebooklm.google.com,notebooklm.google.com,,2026-12-16
+Research and study,Consensus,Consensus,Searches published research papers and shows what the studies found.,https://consensus.app,consensus.app,,2026-12-16
+Research and study,Elicit,Elicit,Finds research papers on a question and pulls out their main findings.,https://elicit.com,elicit.com,,2026-12-16
+Research and study,Duolingo,Duolingo,"Short daily language lessons, with AI practice for speaking and explanations.",https://www.duolingo.com,duolingo.com,,2026-12-16
+Design and images,Canva,Canva,"Templates for posters, posts, CVs and slides, with AI for images, layouts and resizing.",https://www.canva.com,canva.com,,2026-12-16
+Design and images,Microsoft Designer,Microsoft,"Makes graphics, invitations and social posts from a short description.",https://designer.microsoft.com,designer.microsoft.com,,2026-12-16
+Design and images,Adobe Firefly,Adobe,Creates and edits images from a text description. The free plan has a monthly limit.,https://firefly.adobe.com,firefly.adobe.com,,2026-12-16
+Design and images,Adobe Express,Adobe,"Quick designs, flyers and short videos, with templates and AI tools.",https://www.adobe.com/express/,adobe.com/express,,2026-12-16
+Design and images,Ideogram,Ideogram,Makes images from text and is good at putting readable words into a design.,https://ideogram.ai,ideogram.ai,,2026-12-16
+Video and audio,CapCut,CapCut,A video editor for phone and computer with automatic captions and templates.,https://www.capcut.com,capcut.com,,2026-12-16
+Video and audio,Clipchamp,Microsoft,A simple video editor in your browser with auto captions and text-to-voice.,https://clipchamp.com,clipchamp.com,,2026-12-16
+Video and audio,Descript,Descript,"Edit a video or podcast by editing its transcript, like a document.",https://www.descript.com,descript.com,,2026-12-16
+Video and audio,ElevenLabs,ElevenLabs,Turns text into natural-sounding speech in many languages.,https://elevenlabs.io,elevenlabs.io,,2026-12-16
+Video and audio,Runway,Runway,Makes and edits short video clips from text or images.,https://runwayml.com,runwayml.com,,2026-12-16
+Presentations,Gamma,Gamma,Builds a first set of slides or a simple web page from your outline.,https://gamma.app,gamma.app,,2026-12-16
+Presentations,Copilot in PowerPoint,Microsoft,Drafts slides from a document or a prompt inside PowerPoint.,https://www.microsoft.com/microsoft-365/powerpoint,microsoft.com,,2026-12-16
+Presentations,Gemini in Google Slides,Google,Helps you write slide text and create images inside Google Slides.,https://workspace.google.com/products/slides/,workspace.google.com,,2026-12-16
+Notes and getting organised,Notion,Notion,"Notes, to-do lists and projects in one place. Its AI can summarise notes and draft text.",https://www.notion.com,notion.com,,2026-12-16
+Notes and getting organised,Otter.ai,Otter.ai,"Turns lectures, meetings and interviews into text. Always ask before you record anyone.",https://otter.ai,otter.ai,,2026-12-16
+Notes and getting organised,Fireflies.ai,Fireflies.ai,"Joins online meetings, takes notes and lists the action points.",https://fireflies.ai,fireflies.ai,,2026-12-16
+Notes and getting organised,Todoist,Todoist,A to-do list app that can break a big task into smaller steps.,https://www.todoist.com,todoist.com,,2026-12-16
+Notes and getting organised,Zapier,Zapier,"Connects your apps so repeat jobs happen on their own, like saving email attachments to a folder.",https://zapier.com,zapier.com,,2026-12-16
+Coding and building apps,GitHub Copilot,GitHub,Suggests code as you type. Students can get it free through GitHub Education.,https://github.com/features/copilot,github.com,,2026-12-16
+Coding and building apps,Replit,Replit,"Write and run code in your browser, or describe an app and let it build a first version.",https://replit.com,replit.com,,2026-12-16
+Coding and building apps,Cursor,Anysphere,A code editor with AI that can explain and change your code.,https://cursor.com,cursor.com,,2026-12-16
+Coding and building apps,Lovable,Lovable,Builds a working website or app from a description in plain words.,https://lovable.dev,lovable.dev,,2026-12-16
+Coding and building apps,Google Colab,Google,"Run Python in your browser for free, with Gemini to help explain and fix code.",https://colab.research.google.com,colab.research.google.com,,2026-12-16
+Jobs and careers,LinkedIn,LinkedIn,Build a profile employers can find. Its AI can help write your headline and About section.,https://www.linkedin.com,linkedin.com,,2026-12-16
+Jobs and careers,Teal,Teal,Tailors your CV to a job advert and tracks your applications.,https://www.tealhq.com,tealhq.com,,2026-12-16
+Jobs and careers,Kickresume,Kickresume,CV and cover letter templates with an AI writer.,https://www.kickresume.com,kickresume.com,,2026-12-16
